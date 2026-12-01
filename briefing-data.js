@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-11-30T10:26:31.175Z
+// 由 GitHub Actions 自动生成 2026-12-01T17:58:25.226Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "微软将弃用其 Telnet 应用",
+          "text": "室内环境富含微塑料和纳米塑料",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86028",
-          "content": "微软宣布将弃用 Windows 系统中的 Telnet 客户端 telnet.exe。Telnet 是应用层协议，其开发始于 1969 年。传统 Telnet 会话所传输的数据并未加密，账号和密码等敏感数据容易会被窃听，因此很多服务器都会屏蔽 Telnet 服务。Telnet 已被 PowerShell 和 PuTTY 等工具所取代。微软 Windows 从 Vista 起不再默认安装 Telnet 客户端，而是作为一种可选组件提供给用"
+          "link": "https://www.solidot.org/story?sid=86045",
+          "content": "一个研究团队分析了荷兰 Utrecht 市及周边地区 105 个家庭的灰尘样本，发现室内环境富含微塑料和纳米塑料。负责分析了 208 份灰尘样本的微塑料专家 Barbara Scholz-Böttcher 博士表示，每个人都不可避免会接触室内灰尘中的微塑料颗粒。我们每天有 90% 的时间是在室内度过，许多人完全没有意识到，他们在自家中所接触到的塑料颗粒含量如此之高。既是塑料瓶常见成分，也广泛应用于纺织纤维的 PET（聚对苯二甲酸乙二醇酯"
         },
         {
-          "text": "RuneScape 用户密码泄露",
+          "text": "猛禽能猎杀重达 20 公斤的成年狒狒",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86027",
-          "content": "网游《RuneScape》开发商 Jagex 披露其系统遭到未经授权的访问，玩家的电邮、哈希密码和身份验证令牌泄露。Jagex 未披露有多少玩家受到影响。《RuneScape》系列游戏有逾 3 亿玩家账号。Jagex 称玩家游戏数据和支付信息等敏感信息未泄露。在发现遭到入侵之后，Jagex 短暂关闭了游戏服务器，重置了所有账户的登录身份验证令牌。它建议玩家修改密码（复用密码的账号一并修改），重新设置多因素身份验证，警惕发送至其注册邮箱的"
+          "link": "https://www.solidot.org/story?sid=86044",
+          "content": "科学家长期认为猛禽无法捕捉大型灵长类动物，但灵长类动物学家在撒哈拉沙漠 Ennedi 高原发现的证据显示，猛禽能猎杀体重超过 20 公斤的成年狒狒。Ennedi 高原生活着被称为 Papio anubis 的狒狒种群。研究团队在悬崖底部发现了狒狒的头骨和骨骼，上面留有猛禽利爪造成的穿孔和抓痕。这些遗骸属于成年雄性大狒狒，其体重通常超过 20 公斤。此前已知被猛禽捕杀的最重灵长类动物，体重不足 13 公斤。科学家估计，他们发现的八具狒狒骨"
         },
         {
-          "text": "全世界 20 年内净减少 1.77 亿公顷天然林",
+          "text": "Google 宣布扩大短信验证以解锁被封禁的账号",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86026",
-          "content": "天然林具有难以替代的生态价值，但目前正面临严重损失。武汉大学的研究人员在《nature communications》上发表了一项研究，基于卫星遥感数据估算出 2001-2020 年间全球天然林净损失面积达 1.77 亿公顷。不同地区的天然林损失的模式并不同，热带和北方森林地区主要是野火，森林区域边缘地带主要是砍伐，温带主要是天然林被人工林所取代。森林砍伐和森林退化导致地上生物量分别亏损 170 亿吨和 50 亿吨。"
+          "link": "https://www.solidot.org/story?sid=86043",
+          "content": "众所周知，如果你的 Google 账号被自动系统错误封禁了，你很难从搜索巨人找到活人帮助解除封禁，除非你的遭遇辛运的通过社交媒体广泛传播，以至于传到了 Google 的员工或高管耳中。上周末的 Railway 的工程师 Noah Dunnagan 就是这一幸运儿。Dunnagan 猜测他的 Google 账号被封禁与使用 Google 的 AI 编程工具 Antigravity 有关。Google 听到之后立即采取了行动解除了封禁，同时"
         },
         {
-          "text": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
+          "text": "中餐进入非遗名单",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86025",
-          "content": "B 站网友团队发现技嘉控制中心应用（Gigabyte Control Center 或 GCC）会导致技嘉英伟达显卡的游戏性能下降。网友团队发现卡顿问题与 GCC 软件实现的 RGB 灯效同步发生。问题是在英伟达驱动 Nvidia Game Ready Driver 595.71 释出后出现的，该版本驱动修复了游戏《The Ascent》中的一个问题，但也干扰了 GCC 控制 RGB 灯效的 GPU MCU 通信管线。网友团队利用 AI"
+          "link": "https://www.solidot.org/story?sid=86042",
+          "content": "中国申报的遗产项目“中餐——中国人关于食物烹饪及享用的知识和实践”星期二通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有 46 个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。“中餐”是中国人有关食材选择、加工、组配、烹调及美食享用的相关知识和实践。该遗产项目融汇于中国人的一日三餐，贯穿于人生仪礼、传统节庆和日常社交，是中国人文化传承、情感表达、社会实践、审美体验的重要载体。中餐食材选"
         },
         {
-          "text": "Google 因违规暂停比利时的数据中心项目建设",
+          "text": "牛津的 2026 年年度单词是 slopaganda",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86024",
-          "content": "Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Google 未取得相应的规划许可，属于严重违规。Google 在一份声明中表示：“我们在比利时开展业务超过 15 年，始终致力于遵守当地法律。”据当地媒体报道，Google 试图将其拟建的冷却系统从风冷改为从附近的 Sambre 河取水的冷却方式。地区官员拒绝了这一申请，但施工仍在继续"
+          "link": "https://www.solidot.org/story?sid=86041",
+          "content": "2026 年的牛津年度单词是 slopaganda。牛津语言专家从四个候选单词——doomerism、microdrama、post-literate和 slopaganda——中间挑选出 slopaganda，它的定义是利用生成式 AI 制作、通过网络——尤其是社交媒体——广泛传播的低质量宣传内容。它由 slop 和 propaganda 两个单词组合而成。slopaganda 以前被用于比喻粗制滥造、缺乏深度思考与分析的内容。随着 "
         },
         {
-          "text": "天文学家在月球表面下发现巨大隧道证据",
+          "text": "Anthropic 模型在基于格的后量子算法中发现弱点",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86022",
-          "content": "科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引"
+          "link": "https://www.solidot.org/story?sid=86040",
+          "content": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间内解决该问题。Anthropic 称其发现对现有的安全系统不构成实际威胁，但动摇了对基于格的算法的长期信心。Claude 最新模型在两种格算法 ML-KEM 和 ML-DSA 中发现了缺陷，其使用的一"
         }
       ]
     },
@@ -48,40 +48,40 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "瑞银看涨白银至65美元：一旦美联储暂停加息，买家将重新入场",
+          "text": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3786986",
-          "content": "白银的下一轮上涨，未必需要一场真正的供应危机。随着市场重新评估美联储货币政策路径，投资需求能否回暖，正成为影响银价走势的重要变量。 瑞银（UBS）报告认为，即便白银实物市场没有出现供应短缺，银价仍有望迎来大幅反弹。 其核心判断是，一旦美联储加息周期见顶，投资者将重新回到白银市场。瑞银给出的2027年9月目标价为每盎司65美元，较11月25日的39美元高出约三分之二。 这一乐观预期并非没有争议。瑞银预计，2026年白银实物市场可能以供应过"
+          "link": "https://wallstreetcn.com/articles/3787115",
+          "content": "英伟达首席财务官（CFO）Colette Kress在最新讲话中强调，公司增长势头和产品路线图均未受到近期管理层风波影响，AI算力需求依然超过供应，下财年营收增长预期保持不变。 当地时间12月1日周二，Kress在瑞银全球科技与AI大会上接受投资者提问。她表示，英伟达的增长计划“完全没有改变”，大型科技公司的AI资本开支暂时看不到在2027年或2028年见顶的迹象。她还透露，主要云服务商相关协议金额已经超过2.5万亿美元，较此前约2万亿"
         },
         {
-          "text": "2027见闻历，财经人的桌面必备“神历”",
+          "text": "蔚来Q3营收增长56%，净亏损收窄99%，三品牌协同推动盈利能力改善｜财报见闻",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3782813",
-          "content": "本文来自华尔街见闻，欢迎下载APP查看更多"
+          "link": "https://wallstreetcn.com/articles/3787113",
+          "content": "蔚来正逐步走出持续亏损的经营阶段，收入增长与成本控制开始共同推动财务表现改善。 2026年第三季度，蔚来实现总营收339.5亿元，同比增长55.8%；净亏损仅3280万元，较去年同期的34.8亿元收窄99.1%，创上市以来单季度最低亏损纪录。 这一变化背后，是三品牌协同带来的交付增长，以及产品结构优化和费用管理的共同作用。前三季度，公司汽车交付量、总营收和毛利分别同比增长49%、73%和185%， 毛利增速明显高于交付量和营收增速，反映"
         },
         {
-          "text": "高利率之下，全球新云巨头谁更抗压？",
+          "text": "美国10月JOLTS职位空缺超预期升至2024年以来最高水平，裁员人数下降",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3786976",
-          "content": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW，年内新增约8.29GW，已超过2025"
+          "link": "https://wallstreetcn.com/articles/3787111",
+          "content": "10月美国职位空缺数升至两年多以来的最高水平，同时裁员人数下降，显示进入第四季度后劳动力需求走强。 美国劳工统计局周二公布的数据显示， 职位空缺数升至774万个，创下2024年5月以来的新高，高于彭博社调查中所有经济学家的预期。 报告还显示， 裁员人数降至两年多以来的最低水平。衡量每月主动离职人数占比的“离职率”小幅回落至2.1%。 职位空缺的增加显示，在经济增长保持健康的背景下，雇主对增加员工人数的态度略微乐观。金融和保险业、专业和商"
         },
         {
-          "text": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
+          "text": "美国11月ISM制造业指数超预期，新订单与就业走强，成本压力降温",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3786957",
-          "content": "11月30日，A股全天震荡上涨，午后进一步扩大早盘涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 华尔街见闻文章 写道，中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。11月30日，该ETF全天成交额达到433亿元，刷新自身成交额纪录，跨境半导体投资热度持续升温"
+          "link": "https://wallstreetcn.com/articles/3787112",
+          "content": "美国制造业11月表现出现分化：两项制造业景气调查均较前值回落，但整体仍处于扩张区间。其中，ISM制造业PMI虽小幅降至55.4，但新订单和就业指标同步走强，投入价格指数则降至10个月低点，显示制造业需求韧性与成本压力缓和并存。 标普全球公布的美国11月制造业PMI终值降至53.8，低于前值54.9和市场预期54.5，创2026年3月以来新低。ISM制造业PMI则从55.5微降至55.4，高于市场预期的55.0，仍处于2022年以来较强水"
         },
         {
-          "text": "抄底良机已至？美银金融“极端压力”警报触发：历史16次有15次指向市场底部",
+          "text": "亚马逊拟发行130亿美元可转债，规模或增至150亿美元",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3786975",
-          "content": "市场恐慌信号再度亮起，但这一次，华尔街看到的或许不是风险，而是股市触底的机会。 美银全球股票衍生品研究团队在11月26日的报告中指出，全球金融压力指数（GFSI）的“关键压力信号”（CSS）于11月25日触发“风险偏好下降”状态。历史上， 2013年以来该信号16次触发中有15次出现在全球股市低点5%以内，美银认为，本轮调整很可能再次构成反向买入信号。 本轮信号由美股看跌成交量和股票偏斜（Skew）主导，41个子指标中仅有11个在10天"
+          "link": "https://wallstreetcn.com/articles/3787110",
+          "content": "亚马逊计划发行130亿美元可转换优先票据，若额外认购选择权全部行使，融资规模最高可达150亿美元。 这笔交易将为公司提供新的融资来源，同时通过配套衍生品交易降低未来债券转股可能带来的股权稀释。 根据亚马逊12月1日发布的公告，公司拟通过私募方式发行2030年到期的可转换优先票据，面向合格机构投资者出售。亚马逊还计划向初始购买方授予额外认购选择权，允许其增购最多20亿美元票据。 亚马逊表示， 部分募集资金将用于支付与此次发行配套的封顶看涨"
         },
         {
-          "text": "433亿元！中韩半导体ETF连续两日涨停、成交额创历史天量，中韩“稳市”信号共振",
+          "text": "特朗普拟入股英伟达提振AI交易，纳指100涨0.5%，英伟达涨4%，金油齐涨",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3786978",
-          "content": "中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。 11月30日，该ETF全天成交额达到433亿元，刷新自身成交额纪录，跨境半导体投资热度持续升温。 数据显示，该ETF午后成交额就已突破346亿元，超过上周五创下的345.3亿元前期高点，全天成交额位居当日股票型ETF首位。其前三大重仓股分别为SK海力士、三星电子和寒武纪，覆盖韩国存储芯片与中国AI算力两条投资主线。 此外，国内半导体设备ETF国泰涨10.10%"
+          "link": "https://wallstreetcn.com/articles/3787069",
+          "content": "美国政府可能入股英伟达的消息叠加公司密集发布AI布局新计划，为科技股带来提振，英伟达领涨。 周二美股盘初，标普500指数涨0.32%，道琼斯工业平均指数跌0.10%，纳斯达克综合指数涨0.36%，纳斯达克100指数涨0.5%。 个股方面，英伟达涨3.7%，进入连续第三个交易日上涨的趋势之中；Cerebras系统涨18.5%，Nebius、AMD、SK海力士ADR、西部数据、希捷科技等至多涨3.9%，苹果、闪迪、亚马逊、Anthropic"
         }
       ]
     },
@@ -89,40 +89,40 @@ window.BRIEFING_DATA = {
       "title": "其他",
       "items": [
         {
-          "text": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+          "text": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
           "source": "少数派",
-          "link": "https://sspai.com/post/119669",
-          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/119669&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/119862",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;https://sspai.com/post/119862&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "思维导图：要自己「画」，不要「读」别人的",
+          "text": "往返日本数次，这是我的东京购物地图",
           "source": "少数派",
-          "link": "https://sspai.com/post/119533",
-          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/119533&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/119848",
+          "content": "Hello Tokyo，下次我再带着空行李与你相见。<a href=&#34;https://sspai.com/post/119848&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "派早报：Anthropic 否认 Claude 故意破坏行为",
+          "text": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
           "source": "少数派",
-          "link": "https://sspai.com/post/119766",
-          "content": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=&#34;https://sspa"
+          "link": "https://sspai.com/post/119006",
+          "content": "你可能没见过的联想掌上电脑。<a href=&#34;https://sspai.com/post/119006&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "ArcZip：更关心「下一步」的解压工具",
+          "text": "派早报：英伟达扩大国家安全与出口管制合规措施等",
           "source": "少数派",
-          "link": "https://sspai.com/post/119133",
-          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/119133&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/119840",
+          "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=&#34;https://sspai.com/post/119840&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "Why I can't sell you a €1 email inbox（850 分 · 379 评论）",
-          "source": "Hacker News",
-          "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-          "content": ""
+          "text": "派评 | 近期值得关注的 App",
+          "source": "少数派",
+          "link": "https://sspai.com/post/119811",
+          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/119811&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "Banned from Google?（585 分 · 301 评论）",
-          "source": "Hacker News",
-          "link": "https://bannedfromgoogle.com/",
-          "content": ""
+          "text": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+          "source": "少数派",
+          "link": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+          "content": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...<a href=&#34;https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days&#34; target=&#34;_blank&#34;>查看全文<"
         }
       ]
     },
@@ -160,7 +160,7 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "firecrawl/firecrawl：firecrawl / firecrawl Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.（TypeScript）",
+          "text": "firecrawl/firecrawl：firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.（TypeScript）",
           "source": "GitHub",
           "link": "https://github.com/firecrawl/firecrawl",
           "content": ""
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24","2026-11-23"];
+window.BRIEFING_ARCHIVE = ["2026-12-02","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26","2026-11-25","2026-11-24"];
