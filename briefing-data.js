@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-04T02:27:10.825Z
+// 由 GitHub Actions 自动生成 2026-12-05T09:40:40.391Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "水熊虫如何在无水条件下存活 30 年",
+          "text": "Bernie Sanders 呼吁对亿万富翁征税",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86071",
-          "content": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研究人员细致观察了水熊虫负责储存能量、运输养分的储存细胞，分析了细胞的蛋白质组。他们发现，无论细胞处于干燥还是复水状态，其蛋白质水平相近，说明细胞对极端干燥的耐受并不依赖于降解和更换蛋白质。无论含水量如"
+          "link": "https://www.solidot.org/story?sid=86083",
+          "content": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全球 GDP 的17%。如今最富有 1% 群体所拥有的财富，超过了全球最贫困 95% 人口拥有的财富总和。美国最富有 1% 群体所拥有的财富超过了最底层 93% 群体的财富总和。俄罗斯最富有的 500 "
         },
         {
-          "text": "DARPA 测试轨道装配和制造",
+          "text": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86070",
-          "content": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，缩写 NOM4D。项目的核心目标是实现太空超大型结构的建造。所谓超大型结构指的是长度超过 100 米。要建造此类结构，要么采用折叠方"
+          "link": "https://www.solidot.org/story?sid=86082",
+          "content": "密苏里州的一名 35 岁左右的男子吃了一顿牛排芝士三明治晚餐，他身体健康，但过了 6 小时他就因为剧痛惊醒，之后就去世了。医学专家没能确定其具体死因，但所有证据显示他死于 AGS 过敏反应导致的致命休克。当地的一种硬蜱孤星蜱（lone star tick）在叮咬人之后会诱发名为 alpha-gal syndrome（AGS）的过敏反应。被孤星蜱叮咬后人体会产生针对 alpha-gal 的抗体——此类抗体属于 immunoglobulin"
         },
         {
-          "text": "美国男性的睾酮水平过去十年略有上升",
+          "text": "全球暖化增加闪电的频率",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86069",
-          "content": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高 7.4%。这一结果是在排除了年龄、BMI、吸烟、饮酒、糖尿病以及其它可能影响性激素的健康因素后得出的。这一结果对近期部分科学家的警告提出了挑战——这些科学家警告人类正面临一场全球性的男性生殖健康危机。这一男性危机可能并不存在。"
+          "link": "https://www.solidot.org/story?sid=86081",
+          "content": "根据发表在《Earth’s Future》期刊上的一项研究，随着全球暖化闪电的频率可能会增至原来的两倍以上。而闪电会增加火灾、基础设施受损以及人被雷击的风险。研究人员借助机器学习技术，利用历史天气数据，预测了随着气候变暖，落地闪电的频率将会如何变化。数据显示，20 世纪落地闪电的发生频率增加了 11%；到本世纪末，这一增幅最高达到 140%，即全球每升温 1 摄氏度，闪电频率增加 30%。热带地区预计将会出现总量上的最大增幅；而高纬度地"
         },
         {
-          "text": "亚马逊与 Blue Origin 签订 120 次发射合同",
+          "text": "英国 AI 大臣建议英国人开设两个银行账号",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86068",
-          "content": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行 50 次发射，然后是使用尚未经过飞行测试的更强大的新火箭 New Glenn 9×4 执行 70 次发射。亚马逊此前已经预订了逾 100 次的火箭发射合同，签订的火箭公司包括了 ULA、欧洲阿丽亚娜"
+          "link": "https://www.solidot.org/story?sid=86080",
+          "content": "英国 AI 大臣 Kanishka Narayan 建议英国民众开设第二个银行账号以应对 AI 辅助的网络攻击或由此导致的 IT 故障，避免出问题后无法取款。Narayan 称他自己就有两个银行账号去增强应对风险的能力，建议其他人也这么做。问题是如果两个银行使用相同的 IT 系统，那么一家银行发生问题，显然另一家银行也会出现相同问题。如果一个人持有的两个账号所属银行有关联关系，他们应对风险的能力并未因此增强。居民应尽量选择不同的银行卡支"
         },
         {
-          "text": "中国游戏市场收入今年预计突破 3700 亿",
+          "text": "世界最大野生动物通道在加州启用",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86067",
-          "content": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5 亿元，同比增长 12.17%。若今年全年销售收入突破 3700 亿元，意味着同比增幅将超过 5%。报告指出，游戏产业的应用场景已从传统娱乐延伸至教育、医疗与助残等领域。例如中国游戏企业已开发出专为视障"
+          "link": "https://www.solidot.org/story?sid=86078",
+          "content": "世界最大的野生动物通道周三在加州 Agoura 山启用。该通道为动物提供了一条跨越了 101 公路（U.S. Highway 101）的安全通道，101 公路日均车流量约 30 万辆，经常发生与野生动物相关的车祸。这条耗资 1.14 亿美元的 Wallis Annenberg 野生动物通道全长 380 米，横跨两条公路，旨在保护面临威胁的美洲狮，使其免受与汽车发生碰撞的伤害，防止因栖息地割裂导致的基因隔离——基因隔离可能最终导致该物种在"
         },
         {
-          "text": "Steam 11 月发行游戏逾半数使用生成式 AI",
+          "text": "亚马逊限制销售 AI 玩具",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86066",
-          "content": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质的，实际数量可能更高。11 月使用 AI 的游戏数量也超过了 2024 年全年的 2,323 款。45% 的游戏开发者将生成式 AI 用于文本和翻译，近三分之二将 AI 用于美术。2026 年至今使用"
+          "link": "https://www.solidot.org/story?sid=86077",
+          "content": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必须先提供证据证明该玩具：(1)符合相关隐私保护法律和适合儿童年龄的设计规范，（2）具备儿童安全与隐私保护功能，如专为儿童设计的内容过滤机制、允许对儿童的活动、限制及内容进行管控的家长控制功能，以及允许家长审核和删除其子女个人数据的功能。亚马逊表示新政策适用于面向 14 岁以下儿童、利"
         }
       ]
     },
@@ -48,46 +48,70 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "黄仁勋国会听证否认对高官持股知情，特朗普力挺态度松动，议员呼吁拆分英伟达",
+          "text": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787316",
-          "content": "英伟达CEO黄仁勋周四出席美国参议院银行委员会听证会时表示，此前并不知道美国总统特朗普及其家人、商务部长卢特尼克及其家人与英伟达股票投资有关。 黄仁勋还透露， 自己曾与特朗普通话两次、与美国副总统万斯通话一次，并称特朗普从未要求他提供任何回报。 这场听证会将特朗普此前力挺黄仁勋复职的举动，与政府高官投资英伟达的问题联系起来，引发议员对潜在利益冲突的追问。 随着听证会质询不断升级， 特朗普对继续支持黄仁勋的态度也出现一定松动 。他周四在接"
+          "link": "https://wallstreetcn.com/articles/3787432",
+          "content": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称将“对偏离基本面的走势采取果断行动”。这"
         },
         {
-          "text": "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外",
+          "text": "华尔街押注“史诗级暴涨”明年重演，法兴大空头泼冷水：这不是1994，而是危险的1999！",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787335",
-          "content": "特斯拉年度股东大会全面展示了其在人工智能、人形机器人以及太阳能领域的宏大蓝图，但刻意回避了投资者当前最关切的核心议题： 与SpaceX的潜在合并案 。 综合科技媒体The Information和Marketwatch报道，特斯拉董事会主席Robyn Denholm证实，双方的合并谈判取得了一定进展，但明确表示目前尚未达成任何协议，也无法保证最终会达成交易。 马斯克本人在问答环节对合并事宜保持沉默 ，使得这项可能重塑两家总估值超3.5万"
+          "link": "https://wallstreetcn.com/articles/3787431",
+          "content": "华尔街眼下最热的一个类比，正在把2027年的美股推向“史诗级暴涨”的想象：2026年估值大幅压缩，像极了1994年；而1994年之后，标普500在1995年暴涨35%。 法国兴业银行的Albert Edwards在最新策略周报中直接质疑这一类比，因为“起点估值完全不同”。 他认为“标普的35%波动，完全可能向下”。 Edwards的周报标题是《我还能承受多少羞辱？》。他在报告中承认看多者的论证有说服力，也承认市场若再次大涨，自己会显得很"
         },
         {
-          "text": "A股三大股指早盘高开，创业板涨超1%，AI硬件拉升，恒科指涨1%，MiniMax暴涨40%，此前发布新一代M4模型",
+          "text": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787338",
-          "content": "AI大模型股MiniMax延续周四大涨势头，早盘再度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开高走，三大股指盘初集体上涨，创业板涨超1%，AI硬件反弹，光模块、光芯片、存储芯片等集体拉升，量子技术、加密货币概念股再度爆发，油气、银行等陷入调整。 港股早盘震荡上涨，恒指低开高走，恒科指拉升涨超1%，权重科网股集体爆发，AI大模型股大涨，MiniMax涨超"
+          "link": "https://wallstreetcn.com/articles/3787430",
+          "content": "高盛最新一份半导体行业报告提出，投资者盯着2028年以后的AI资本支出会不会掉下来，方向可能看偏了。 真正决定钱往哪赚的是芯片厂接下来要把钱花在哪里——单颗芯片缩小的路快走完了， 接下来的竞争在封装、供电、材料和系统设计上。该行认为，谁能卡住这些技术瓶颈，谁就有利润空间和股价空间。 跨越“摩尔之墙”，从“把芯片做得更小”变成“把芯片搭得更聪明” “摩尔定律”这四个字，很多人听过但未必清楚。几十年来，芯片行业靠一条简单路线： 把单个晶体管"
         },
         {
-          "text": "这一次，币圈为何“这么慌”？1/3的比特币存储在“已公开地址”",
+          "text": "大摩下调宁德时代目标价12%：降价换出清，2027年是盈利低点",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787337",
-          "content": "人工智能与量子计算的快速发展，正对加密货币的底层密码学构成前所未有的安全挑战，约三分之一的流通比特币面临被盗风险。 美国情报机构以及多家全球顶级科技公司近日罕见发出联合呼吁，敦促各方加速全面升级数字安全系统，以抵御新兴的量子计算与人工智能威胁。 这一警告引发了加密货币市场的剧烈动荡。比特币价格周四重挫逾14%，跌破51000美元大关，创下两年来新低，并连带拖累多只加密货币ETF出现两位数跌幅。 潜在的安全隐患促使加密行业迅速采取防御措施"
+          "link": "https://wallstreetcn.com/articles/3787429",
+          "content": "摩根士丹利将宁德时代H股目标价从390港元下调至345港元，降幅12%，维持“与大市同步”评级。下调的理由是公司可能主动降价出清储能过剩产能，并非需求转弱。该行认为， 宁德时代愿意用短期利润率换取2028年之后的结构性增长。 按12月2日收盘价323.2港元计算，新目标价对应约7%的上行空间。该行在报告中写道：“我们认为宁德时代H股目前估值合理。” 盈利预测同步下调。2026至2028年每股收益分别下调7.5%、15%和14.5%，20"
         },
         {
-          "text": "七天反弹20%！韩股进入技术性牛市",
+          "text": "黄仁勋闭门纪要曝光“复职内幕”：万斯亲自致电“保驾”，白宫出面为复职背书",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787336",
-          "content": "12月4日周五，韩国综合指数盘中一度上涨2.6% ，韩国股市自11月低点七个交易日内反弹超20%，进入技术性牛市门槛。 AI硬件板块受网络安全需求预期改善提振走强。 三星电子与SK海力士成为韩股涨势的最大推手，两家公司周五盘中股价均上涨逾4%。 这是韩股过去五个月经历深度熊市下跌后，第二次在短期内实现20%级别的反弹。 快速拉升缓解了此前因高杠杆散户头寸平仓和市场担忧加剧所带来的剧烈震荡。 目前市场焦点集中在反弹能否持续。机构普遍认为1"
+          "link": "https://wallstreetcn.com/articles/3787427",
+          "content": "美国众议院外交事务委员会12月4日公布了英伟达CEO黄仁勋本周闭门作证的253页完整记录。这份记录首次还原了黄仁勋突然辞职后，如何在白宫的直接介入下重返公司的全过程。 据NBC新闻等媒体12月5日报道，纪要显示，美国副总统万斯曾亲自致电黄仁勋，转达特朗普政府对其回归的明确支持，白宫并主动提出可向英伟达董事会提供背书，确认黄仁勋复职不构成国家安全风险。 这份文件的公开，使得黄仁勋在英伟达辞任约一周后即重返公司这一震惊商界的事件，第一次有了"
         },
         {
-          "text": "MiniMax发布2.74万亿参数旗舰M4：架构优化降低HBM依赖，昇腾950DT上跑出百Token/秒",
+          "text": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787314",
-          "content": "12月3日，MiniMax发布新一代旗舰大模型M4。这是一款开放权重的原生多模态MoE模型，总参数2.74万亿、单Token激活660亿参数，支持100万Token上下文，可输入文字、图片和视频。相比上一代M3的4280亿总参数、230亿激活参数，总参数翻了6倍多，MiniMax由此进入3万亿参数俱乐部。 模型最受关注的是国产算力适配。M4已在华为昇腾950DT和阿里平头哥真武M890超节点上完成优化，这里说的是推理部署，训练并未在国产"
+          "link": "https://wallstreetcn.com/articles/3787425",
+          "content": "一场未经证实的关于人工智能在密码学领域取得根本性突破的传闻，精准击穿了加密货币市场的脆弱防线，引发了一场极具破坏性的恐慌抛售。这起事件不仅凸显了杠杆资金在利空传言面前的极度敏感，也暴露了全球金融市场对底层加密算法安全性的深层焦虑。 当地时间12月4日，争议人物Martin Shkreli爆料， OpenAI已向美国情报机构披露了关于“P=BQP”的数学证明，并声称广泛使用的P-256椭圆曲线加密算法已遭遇“实用性攻破”。 然而，Open"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120053",
+          "content": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。<a href=&#34;https://sspai.com/post/120053&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "本周看什么 | 最近值得一看的 9 部作品",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120038",
+          "content": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=&#34;https://sspai.com/post/120038&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+          "source": "少数派",
+          "link": "https://sspai.com/post/119145",
+          "content": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？<a href=&#34;https://sspai.com/post/119145&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+          "source": "少数派",
+          "link": "https://sspai.com/post/119956",
+          "content": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=&#34;https://sspai.com/post/119956&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "派早报：微信适配液态玻璃和 iPhone Duo 等",
           "source": "少数派",
@@ -99,30 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/119984",
           "content": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...<a href=&#34;https://sspai.com/post/119984&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "新玩意 257｜少数派的编辑们最近买了啥？",
-          "source": "少数派",
-          "link": "https://sspai.com/post/119988",
-          "content": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...<a href=&#34;https://sspai.com/post/119988&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-          "source": "少数派",
-          "link": "https://sspai.com/post/119957",
-          "content": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。<a href=&#34;https://sspai.com/post/119957&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-          "source": "少数派",
-          "link": "https://sspai.com/post/119930",
-          "content": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=&#34;https://sspai.com/post/119930&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-          "source": "少数派",
-          "link": "https://sspai.com/post/119918",
-          "content": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……<a href=&#34;https://sspai.com/post/119918&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -130,39 +130,39 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "elementalsouls/Claude-BugHunter：elementalsouls / Claude-BugHunter A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.（Python）",
+          "text": "mattpocock/skills：mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.（Shell）",
           "source": "GitHub",
-          "link": "https://github.com/elementalsouls/Claude-BugHunter",
+          "link": "https://github.com/mattpocock/skills",
           "content": ""
         },
         {
-          "text": "obra/superpowers：obra / superpowers An agentic skills framework & software development methodology that works.（Shell）",
+          "text": "bitcoin/bitcoin：bitcoin / bitcoin Bitcoin Core integration/staging tree（C++）",
           "source": "GitHub",
-          "link": "https://github.com/obra/superpowers",
+          "link": "https://github.com/bitcoin/bitcoin",
           "content": ""
         },
         {
-          "text": "HKUDS/CLI-Anything：HKUDS / CLI-Anything \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/（Python）",
+          "text": "thesysdev/openui：thesysdev / openui The Open Standard for Generative UI（TypeScript）",
           "source": "GitHub",
-          "link": "https://github.com/HKUDS/CLI-Anything",
+          "link": "https://github.com/thesysdev/openui",
           "content": ""
         },
         {
-          "text": "jingyaogong/minimind：jingyaogong / minimind 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.（Python）",
+          "text": "andrewyng/openworker（Python）",
           "source": "GitHub",
-          "link": "https://github.com/jingyaogong/minimind",
+          "link": "https://github.com/andrewyng/openworker",
           "content": ""
         },
         {
-          "text": "cursor/plugins：cursor / plugins Cursor plugin specification and official plugins（TypeScript）",
+          "text": "Universidade-Livre/ciencia-da-computacao：Universidade-Livre / ciencia-da-computacao 🎓 Um caminho para a educação autodidata em Ciência da Computação!",
           "source": "GitHub",
-          "link": "https://github.com/cursor/plugins",
+          "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
           "content": ""
         },
         {
-          "text": "firecrawl/firecrawl：firecrawl / firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.（TypeScript）",
+          "text": "ravindu644/Droidspaces-OSS：ravindu644 / Droidspaces-OSS A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty（Kotlin）",
           "source": "GitHub",
-          "link": "https://github.com/firecrawl/firecrawl",
+          "link": "https://github.com/ravindu644/Droidspaces-OSS",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-04","2026-12-03","2026-12-02","2026-11-30","2026-11-29","2026-11-28","2026-11-27","2026-11-26"];
+window.BRIEFING_ARCHIVE = ["2026-12-05","2026-12-04","2026-12-03","2026-12-02","2026-11-30","2026-11-29","2026-11-28","2026-11-27"];
