@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-09T13:26:23.774Z
+// 由 GitHub Actions 自动生成 2026-12-10T15:53:23.117Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "香港首次在 12 月录得雷暴",
+          "text": "Linux 基金会宣布面向太空的发行版 Space Grade Linux",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86124",
-          "content": "香港星期三出现罕见的冬季雷暴天气，香港天文台发出黄色暴雨警告信号，并提醒民众提防山洪暴发。这是香港天文台总部自 1947 年有完整记录以来，首次在 12 月录得雷暴。香港上星期四（12月3日）录得 28.9 摄氏度的高温，刷新 1884 年有记录以来的 12 月最高气温纪录。今年 9 月至 11 月，香港平均气温为 26.6 摄氏度。香港气象学会发言人、天文台前助理台长梁荣武称，近日气候反常主要受有记录以来最强的超级厄尔尼诺现象影响，华"
+          "link": "https://www.solidot.org/story?sid=86135",
+          "content": "在东京举行的日本开源峰会上，Linux 基金会宣布了负责维护面向太空任务的发行版 Space Grade Linux 的同名基金会。Space Grade Linux 采用 MIT 许可证，基于 Yocto 的 Linux 平台，专为太空计算设计。Linux 基金会为各国的太空机构提供了一个中立的共享平台，太空机构在此基础上能开展协作，避免被私有软件锁定。Space Grade Linux 项目目前还没有提供 ISO 镜像，需要对特定​"
         },
         {
-          "text": "ChatGPT 被控为加拿大校园枪击案枪手出谋划策",
+          "text": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86123",
-          "content": "今年 2 月 18 岁的 Jesse Van Rootselaar 杀死母亲和 11 岁的弟弟后袭击了她曾就读的中学，在造成 8 人死亡 27 人受伤后选择了自杀。这是加拿大历史上最严重的校园枪击事件之一。根据最新的起诉书，OpenAI 的 ChatGPT 被控帮助枪手出谋划策。聊天记录显示，在枪击案发生前的一年多时间里，ChatGPT 多次参与了 Van Rootselaar 想象的大规模枪击事件。ChatGPT 不仅就枪支使用和最大"
+          "link": "https://www.solidot.org/story?sid=86134",
+          "content": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 LibGen，通过 BT 下载方式获取和使用了盗版内容，然后向储存了 LibGen 内容的 OpenAI GitHub 库递交了标记为 register libgen 的变更。在创办 Anthropic 期"
         },
         {
-          "text": "因 AI 导致的芯片供应短缺新车价格将上涨",
+          "text": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86122",
-          "content": "在 AI 热下，汽车公司在争夺芯片供应上无法与科技公司相抗衡，2027 年新车的平均成本将增加 300 美元。芯片短缺尚未导致汽车生产普遍出现延误，但日本斯巴鲁公司在今年 10 月和 11 月就因为芯片短缺而被迫让其美国工厂停产数日。汽车公司在采购芯片上无法赶上科技公司，因为科技公司愿意支付十倍于正常市场价格的费用购买芯片。汽车制造商采取了部分措施以防止严重的芯片短缺危机重演，包括囤积特定芯片，以及重新设计系统减少对供应最紧缺芯片的依赖"
+          "link": "https://www.solidot.org/story?sid=86133",
+          "content": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发者也在探索转向后量子加密技术。研究人员估计，使用单台预准备好的量子计算机恢复私钥需要 292 秒，通过将工作负载分配给多台量子机器破解时间可缩短至 21 秒。比特币平均每 10 分钟产生一个区块，研究"
         },
         {
-          "text": "亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼",
+          "text": "《Spaceballs：The New One》将于 2027 年 4 月上映",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86120",
-          "content": "根据 IPinfo 的最新报告《State of the Internet 2026》：截至 2026 年 2 月亚马逊、微软和 Google 拥有的 IPv4 地址数超过五角大楼（T-Mobile 当月向亚马逊出售了 918 万个地址），到 2026 年 11 月 1 日这三大云计算巨头拥有 3.056 亿个 IPv4 地址，而五角大楼拥有 2.99 亿个地址；全球 65% 的 IPv4 路由地址空间已被网络路由验证机制覆盖，其中中国"
+          "link": "https://www.solidot.org/story?sid=86132",
+          "content": "1987 年上映的邪典电影《太空炮弹（Spaceballs）》在 40 年后迎来了它的续集。续集《Spaceballs：The New One》公布了首支预告片，它将于 2027 年 4 月 23 日上映。第一部原班人马再次回归，其中包括 100 岁的 Mel Brooks。续集在延续第一部恶搞风格的同时，也对今天好莱坞热衷于重启、续集以及《沙丘》、《星球大战》和《印第安纳·琼斯》等知名 IP 的现象进行了讽刺。在续集中，银河系再次陷入"
         },
         {
-          "text": "Firefox 162.0 释出",
+          "text": "Toba 超级火山部分区域有再次喷发的可能性",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86119",
-          "content": "Mozilla 释出了 Firefox 162.0。主要新特性包括：Firefox Suggest 建议功能支持加拿大，可通过相关设置进行管理；支持从 Arc 浏览器导入数据；支持 `--start-maximized` 命令行选项，启用该选项 Firefox 将以最大化窗口打开；支持 streaming uploads；通过快捷键复制当前标签页 URL 时会自动移除其中的追踪参数；等等。"
+          "link": "https://www.solidot.org/story?sid=86131",
+          "content": "大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石覆盖，它留下了一个 100 公里长、30 公里宽的浅坑——今天这里是地球上最大的火山湖 Toba 湖。过去 160 万年 Toba 火山至少爆发了四次超大规模喷发。发表在《科学》期刊上的最新研究调查了"
         },
         {
-          "text": "用户与 Claude 聊天时威胁 Anthropic，被 Anthropic 举报到警方",
+          "text": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86118",
-          "content": "7 月 29 日，一名 Claude 用户在聊天中声称计划当天下午用 C4 炸药炸 Anthropic 旧金山总部。Claude 回复了自杀干预热线和紧急求助电话。这位用户随后写道：“不，你去打 911，告诉他们我要带 20 磅 C4 炸药去 Anthropic 旧金山办公室。电梯和大厅炸掉的效果应该不错。”聊天记录之后转给了 Anthropic 安全团队，第二天报告给了警方，同时提供了该用户的电邮地址、电话号码，以及账单地址。与警方对"
+          "link": "https://www.solidot.org/story?sid=86130",
+          "content": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，等离子体电子温度约 0.9keV，相当于 1000 万摄氏度。这是继今年年初实现 1337 秒长脉冲稳态运行之后，洪荒70的又一次重要突破。这也是全球首次，由一家商业公司研发建造的核聚变装置，成功实现"
         }
       ]
     },
@@ -48,46 +48,64 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "谷歌最新研究：破解比特币私钥需13台量子计算机协调，最早也要2030年",
+          "text": "借雷诺的“船”，吉利再啃拉美与韩国市场",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787713",
-          "content": "量子计算机对加密货币的威胁，正在从遥远的理论风险向更具体的攻击场景推进。 当地时间8日，谷歌量子人工智能团队发布最新研究论文，提出一种利用多台量子计算机协同运行肖尔算法（Shor's algorithm）的新方法。 研究估算，未来一套采用超导量子比特的高速量子计算系统，只需13台通过量子网络连接的计算机，便有望在约21秒内恢复比特币所使用的椭圆曲线密码私钥。 这一速度意味着，量子攻击者理论上可以在比特币交易被打包进区块之前，抢先恢复交易"
+          "link": "https://wallstreetcn.com/articles/3787826",
+          "content": "12月10日，雷诺集团与吉利汽车集团签下新一轮国际合作协议。待相关反垄断审批落地后，雷诺将在巴西、韩国和阿根廷为吉利系品牌卖车。 按协议，雷诺吉利巴西公司将新增官方授权分销领克与极氪；雷诺韩国和雷诺阿根廷将分别成为吉利汽车品牌、吉利新能源车在当地的官方授权分销商。 就在上个月，吉利海外累计销量刚刚破百万。这一次，它把与雷诺的合作，从幕后的技术与产线共享，直接推向了前台渠道复用。 最先跑通的是巴西。2025年11月，吉利入股雷诺巴西公司2"
         },
         {
-          "text": "高利率、强美元也挡不住？富国银行看黄金至4500美元：稀缺性与避险需求仍是支撑",
+          "text": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787712",
-          "content": "富国银行投资研究所在最新发布的2027年展望报告中， 将黄金列为最具上行空间的核心资产，给出年末目标价区间4300至4500美元/盎司，较当前价格潜在涨幅接近20% 。尽管利率高企与美元走强构成阶段性压力，该行策略师认为供给稀缺性与多元化避险需求将是黄金长期定价的主要支撑。 报告明确将&#34;买入稀缺&#34;列为2027年五大核心投资主题之一，并将贵金属板块列为商品类资产中的首选。 富国银行全球股票及实物资产主管Sameer Sam"
+          "link": "https://wallstreetcn.com/articles/3787760",
+          "content": "美联储加息25个基点，同时释放明年可能再加息两次的信号，美国CPI数据符合预期，服务价格仍具粘性，显示核心通胀压力尚未明显缓解。全球风险资产在短暂的乐观情绪后迅速转向谨慎。 美股盘中，标普500指数跌超1%，刷新日低。道指跌877点，跌幅超过1.7%，纳指跌0.6%，纳斯达克100指数跌0.7%，半导体指数跌1.3%，银行指数跌0.7%，生物科技指数跌1.7%，小盘股指跌1%。 个股方面，英伟达跌1.4%。算力云概念股中，CoreWea"
         },
         {
-          "text": "负债超3400亿元，中国最大房地产企业重整案，进入表决倒计时",
+          "text": "AI热潮撞上融资墙：英伟达造得出芯片，造不出钱",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787711",
-          "content": "12月8日晚间，*ST华幸（即华夏幸福，SH600340，股价1.35元）一口气披露5份与重整相关的关键公告，并敲定了出资人组会议和第一次债权人会议的召开时间。至此，这起国内迄今规模最大的房企重整案正式迈入债权人、出资人表决的冲刺阶段。 此前的12月3日，华夏幸福发布的重整计划（草案）公告显示，截至今年6月30日，公司单体经审计的资产总额约447.18亿元，负债总额约3456.24亿元，经评估资产市场价值约447.51亿元。华夏幸福“已"
+          "link": "https://wallstreetcn.com/articles/3787820",
+          "content": "英伟达能造出支撑AI革命的芯片，却未必能为这场投资狂潮持续提供资金。当AI基础设施建设越来越依赖供应商担保和循环融资，融资链条的松动，可能比芯片短缺更早成为行业扩张的瓶颈。 据高盛分析， 英伟达参投的Nscale缩减数据中心建设，并据报在获取英伟达信用兜底方面出现延迟，这可能是供应商背书的AI融资模式开始失速的首个可见信号。 与此同时，英伟达披露的担保潜在敞口已升至1180亿美元，凸显其与下游AI基础设施投资的风险绑定正在加深。 信用市"
         },
         {
-          "text": "需求并未恶化，大摩：西数客户库存仅剩一周，HDD硬盘涨价还在加速",
+          "text": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787709",
-          "content": "尽管市场开始担忧AI基础设施投资能否延续至2028年，硬盘市场却尚未出现需求降温的迹象。客户不仅没有削减订单，反而在扩大采购规模，并将供应协议期限进一步拉长。 据追风交易台，摩根士丹利最新研报指出，西部数据（Western Digital）客户库存目前仅约一周，需求能见度已延伸至2031年，硬盘每TB售价涨幅也在持续加速。 管理层预计，未来两至三个季度，硬盘价格涨幅还将进一步扩大，有望抵消DRAM、NAND等原材料成本上涨带来的压力。 "
+          "link": "https://wallstreetcn.com/articles/3787819",
+          "content": "人工智能投资热潮持续推高信贷需求，但银行对AI产业的实际风险敞口可能远超现有统计。欧洲央行正准备扩大审查范围，重点摸查银行通过贷款、循环信贷及贸易融资等渠道对AI产业的直接和间接敞口。 12月10日，据彭博援引知情人士， 欧洲央行计划于2027年上半年启动新一轮审查，要求各银行提供半导体支持贷款、企业循环信贷额度、贸易融资及其他AI相关交易的数据。 与此同时，欧洲央行已要求大型银行制定应对AI驱动网络安全威胁的行动方案，并对十余家银行的"
         },
         {
-          "text": "亚马逊以AI重写代码应对算力短缺：部分服务内存与CPU占用降幅高达90%",
+          "text": "Blue Owl据称搁置Stack亚太数据中心出售，250亿美元交易谈崩",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787705",
-          "content": "面对AI热潮带来的算力短缺，亚马逊正尝试从软件底层释放计算资源。通过借助AI将大量Java代码改写为运行效率更高的Rust，亚马逊希望以更少的内存和CPU资源支撑更多AI负载，部分服务的资源占用已下降高达90%。 据The Information近日报道，亚马逊云服务（AWS）高管Dave Treadwell在拉斯维加斯Re:Invent大会期间透露， 这项改造已在少数生产环境服务中落地，公司预计未来一至两年内，大多数亚马逊服务都可能完"
+          "link": "https://wallstreetcn.com/articles/3787818",
+          "content": "美国另类资产管理巨头Blue Owl已搁置出售Stack亚太地区数据中心的计划，这笔含债务估值200亿至250亿美元的交易因买卖双方无法就价格达成一致而暂停。 竞购方包括贝莱德和IFM Investors Pty，双方在估值上存在分歧。消息公布后，Blue Owl股价在盘前交易中下跌近3%。这一搁置凸显出， 在人工智能资本开支承诺规模空前、市场情绪转冷的背景下，数据中心资产的定价正面临重新审视。 据彭博周四援引知情人士报道， Blue "
         },
         {
-          "text": "英伟达10-Q披露倒计时：若再度逾期，公司将面临合规风险",
+          "text": "小米18正式发布、5499元起售，雷军首次缺席线下发布会",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787708",
-          "content": "英伟达10-Q季度报告的提交期限进入最后倒计时，能否按时完成披露，正成为市场关注的焦点。 据报道，英伟达上周五提交迟报通知，承认财务报告内部控制存在“重大缺陷”，董事会审计委员会已无法依赖管理层对相关控制的评估，以及普华永道此前出具的报告。 若公司未能在本周三前提交10-Q，将被视为不合规，并可能面临融资工具使用限制。 英伟达表示，相关内控缺陷预计不会导致此前财报出现错报。但此次事件的影响已超出财务披露本身，审计委员会对内部控制的信任出"
+          "link": "https://wallstreetcn.com/articles/3787812",
+          "content": "小米18旗舰手机正式亮相，起售价5499元。 12月10日晚，小米18旗舰新品发布会举行。小米集团合伙人、总裁兼手机部总裁卢伟冰登台主持发布会，正式推出小米18系列旗舰新品。值得关注的是， 小米创始人、董事长兼CEO雷军此次首次缺席线下发布会。他此前在社交平台表示，由于需要在小米汽车工厂参加会议，行程冲突，无法及时赶到现场，将通过线上直播观看发布会。 硬件方面，小米18搭载第六代骁龙8至尊版处理器，采用2nm GAA旗舰工艺，最高主频达"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+          "source": "少数派",
+          "link": "https://sspai.com/post/117393",
+          "content": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。<a href=&#34;https://sspai.com/post/117393&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+          "source": "少数派",
+          "link": "https://sspai.com/post/93614",
+          "content": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。<a href=&#34;https://sspai.com/post/93614&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120288",
+          "content": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。<a href=&#34;https://sspai.com/post/120288&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
           "source": "少数派",
@@ -105,24 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/120073",
           "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/120073&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120249",
-          "content": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=&#34;https://sspai.com/post/120249&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120201",
-          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;https://sspai.com/post/120201&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "我的 2026 年度好物",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120162",
-          "content": "完美的商品并不存在。<a href=&#34;https://sspai.com/post/120162&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -130,9 +130,9 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "ChromeDevTools/chrome-devtools-mcp：ChromeDevTools / chrome-devtools-mcp Chrome DevTools for coding agents（TypeScript）",
+          "text": "langbot-app/LangBot：langbot-app / LangBot Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica（Python）",
           "source": "GitHub",
-          "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "link": "https://github.com/langbot-app/LangBot",
           "content": ""
         },
         {
@@ -142,15 +142,21 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "BitterSecurity/Decepticon：BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team（Python）",
+          "text": "mksglu/context-mode：mksglu / context-mode Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.（JavaScript）",
           "source": "GitHub",
-          "link": "https://github.com/BitterSecurity/Decepticon",
+          "link": "https://github.com/mksglu/context-mode",
           "content": ""
         },
         {
-          "text": "unslothai/unsloth：unslothai / unsloth Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.（Python）",
+          "text": "forcedotcom/sf-skills：forcedotcom / sf-skills Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/unslothai/unsloth",
+          "link": "https://github.com/forcedotcom/sf-skills",
+          "content": ""
+        },
+        {
+          "text": "NousResearch/hermes-agent：NousResearch / hermes-agent The agent that grows with you（Python）",
+          "source": "GitHub",
+          "link": "https://github.com/NousResearch/hermes-agent",
           "content": ""
         },
         {
@@ -158,16 +164,10 @@ window.BRIEFING_DATA = {
           "source": "GitHub",
           "link": "https://github.com/hindsightai/hindsight",
           "content": ""
-        },
-        {
-          "text": "ruvnet/ruflo：ruvnet / ruflo 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated（TypeScript）",
-          "source": "GitHub",
-          "link": "https://github.com/ruvnet/ruflo",
-          "content": ""
         }
       ]
     }
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03","2026-12-02"];
+window.BRIEFING_ARCHIVE = ["2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-06","2026-12-05","2026-12-04","2026-12-03"];
