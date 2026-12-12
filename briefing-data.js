@@ -1,4 +1,4 @@
-// 由 GitHub Actions 自动生成 2026-12-11T17:00:10.709Z
+// 由 GitHub Actions 自动生成 2026-12-12T15:58:44.222Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
   "date": "2026-12-12",
@@ -48,46 +48,58 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
+          "text": "“并不特别关注股市”！华尔街热议沃什这句话：2018会再现吗？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787927",
-          "content": "12月11日，晶华微（688130.SH）收到浙江证监局下发的《行政处罚事先告知书》，因涉嫌欺诈发行及信息披露违法违规，面临重大违法强制退市风险。 成立于2005年的晶华微主要从事高性能模拟及数模混合集成电路的研发与销售，于2022年7月29日登陆科创板，IPO募集资金总额达10.48亿元。 监管调查发现，早在上市之前，晶华微便已涉嫌通过虚构业务虚增营业收入及利润。 2022年一季度，晶华微通过与正大科技、品信智能、天晟电子、群芯微4家"
+          "link": "https://wallstreetcn.com/articles/3787962",
+          "content": "美联储主席沃什一句“我不会说我对股市本身特别关注”，迅速引发华尔街热议。 这番表态不禁让人想起2018年第四季度：当时，鲍威尔领导下的美联储坚持鹰派立场，即使股市大幅下跌、金融条件持续收紧，仍继续加息，最终在2019年初转向。 12月9日，在最新一次FOMC新闻发布会上，沃什表示，相比股市本身，他更关注金融市场整体状况，通过债券、外汇和大宗商品等多个市场衡量金融条件。这意味着，股市涨跌并非其判断货币政策的核心依据，也让市场开始质疑美联储"
         },
         {
-          "text": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
+          "text": "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787924",
-          "content": "英伟达股价已跌破黄仁勋重获CEO职位前的低点，引发市场对AI算力融资循环是否正在出现裂缝的担忧。与此同时，标普500指数全部板块单日跌幅均超1%，创逾一年来最大范围抛售。信贷市场同步承压，表明此次波动已不限于股票投资者。 英伟达信用违约互换利差持续走阔，显示债券市场投资者的不安情绪正在加剧。 据高盛交易台数据，本轮标普500指数抛售波及所有板块，是自2025年4月以来首次出现此类全面下跌，意味着这是一年多来美国股市最大范围的系统性抛售。"
+          "link": "https://wallstreetcn.com/articles/3787964",
+          "content": "OpenAI确认，其首款消费级硬件设备的公开亮相将推迟至2027年，而非此前规划的2026年。这一调整发生在公司筹备IPO的关键节点，外界对这款与前苹果设计师Jony Ive联合开发的神秘产品的关注也随之升温。 据《财富》杂志独家报道，OpenAI已向该媒体确认，公司不再计划在2026年内揭晓该设备。销售时间窗口仍维持在2027年，推迟的仅是产品发布与亮相环节。OpenAI拒绝就推迟原因进一步置评。 在上周五一场围绕GPT-6.3 As"
         },
         {
-          "text": "美股跌势蔓延，贝莱德却称“没有恐慌”：真正的问题是买家不出手",
+          "text": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787923",
-          "content": "美股本周遭遇广泛抛售，但市场下跌的背后，可能并非投资者急于离场，而是买盘不足导致交易流动性收缩。 12月11日，贝莱德全球首席投资策略师李薇在接受彭博电视采访时表示， 此轮下跌呈现出一种“诡异的平静”，市场“没有恐慌，更像是一场买盘罢工，流动性的缺失又进一步放大了跌势”。 她认为，投资者的集体观望而非恐慌性抛售，是理解当前市场调整的关键。 这一判断也得到市场数据的印证。周四，标普500指数所有板块跌幅均超过1%，为2025年4月以来首次"
+          "link": "https://wallstreetcn.com/articles/3787959",
+          "content": "当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给出的答案，可能会让所有人意外：一匹马。 这匹马名叫Calypso，住在他位于意大"
         },
         {
-          "text": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
+          "text": "今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787870",
-          "content": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五美股盘初，标普500指数跌0.15%，道琼斯工业平均指数跌0.37%，纳斯达克综合指数涨0.10%，纳斯达克100指数涨0.1%，中概指数涨2.3%。 个股方面，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Cerebras系统、Meta、博通、闪迪、Nebius集团、CoreWeav"
+          "link": "https://wallstreetcn.com/articles/3787961",
+          "content": "AI行业正在从技术能力的快速提升，走向商业价值的兑现。Agent编程的突破让AI开始真正参与复杂工作，而巨额基础设施投入也让行业不得不面对一个更现实的问题：钱投进去之后，究竟能赚回来多少？ 知名科技分析师Benedict Evans在2026年12月11日播出的a16z Show节目中指出， 今年AI行业出现了两个重要变化：一是Agent编程取得突破，AI不再只是回答问题、辅助写代码，而是开始具备完成复杂任务的能力；二是大型科技平台公司"
         },
         {
-          "text": "雷鸟再推全彩光学方案，AI眼镜争夺视觉交互入口",
+          "text": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787921",
-          "content": "智能眼镜正在尝试将全彩显示装进更接近普通眼镜的产品中。 12月11日，雷鸟创新发布第四代彩色光学系统，并同步亮相首款搭载该系统的AI眼镜雷鸟iO+。 据雷鸟创新披露，新一代全彩MicroLED光引擎体积仅为0.15立方厘米，较上一代缩小近60%，同等性能下整体能耗降低36%，为目前全球最小的量产全彩MicroLED光引擎。 雷鸟iO+整机重量约45克，支持双目全彩3D显示和单目全彩显示两种模式，可呈现2米距离下等效32英寸的画面。雷鸟创"
+          "link": "https://wallstreetcn.com/articles/3787957",
+          "content": "AI正在制造新的安全威胁，也为网络安全行业带来一轮投资热潮。 12月12日，据英国《金融时报》报道，AI工具的普及正在扩大钓鱼攻击规模，由AI驱动的自主攻击也愈发频繁。美国国家安全局本月还警告称，AI公司已取得突破性进展，对现有加密体系构成实质威胁。企业应对新型攻击、迁移至下一代加密标准的需求，正推动网络安全支出持续增长。 这一趋势已反映在股价表现上。 以网络安全软件为主营业务的Palo Alto Networks、CrowdStrik"
         },
         {
-          "text": "禾赛加码空间智能，瞄准机器人训练数据市场",
+          "text": "特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3787922",
-          "content": "在激光雷达之外，禾赛正在拓展一项与机器人研发相关的数据生意。 12月11日，华尔街见闻从禾赛方面了解到，禾赛Kosmo团队近日公布几何基础模型Kosmo-GFM的研究成果。 实验结果显示，在引入Kosmo空间数据后，模型深度预测的绝对相对误差最高降低26.2%，相机位姿估计精度也有所提升。在公开评测基准SpatialBench的两组测试中，该模型的部分核心指标优于参与比较的其他模型。 这是禾赛继今年10月发布三维世界数据引擎Kosmo之"
+          "link": "https://wallstreetcn.com/articles/3787960",
+          "content": "美国总统特朗普签署第19号国家安全总统备忘录（NSPM-19），要求联邦民用机构在12个月内移除或替换过时系统，并全面运用人工智能强化网络防御，标志着特朗普政府在AI驱动的网络威胁背景下推出迄今最系统性的联邦网络安全政策框架。 备忘录于12月12日（当地时间11日）生效，核心措施包括要求各机构在30至180天内分阶段完成系统盘点、风险评估与漏洞修复，并将联邦拨款与州政府落实基本网络安全要求挂钩。 备忘录将AI统称为&#34;超级智能&#"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "如何看待可穿戴设备给出的健康建议？",
+          "source": "少数派",
+          "link": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+          "content": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...<a href=&#34;https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices&#34; target=&#34;_blank&"
+        },
+        {
+          "text": "2026 全球主流 AI 大模型实测盘点",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120297",
+          "content": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？<a href=&#34;https://sspai.com/post/120297&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "本周看什么 | 最近值得一看的 11 部作品",
           "source": "少数派",
@@ -111,18 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/120372",
           "content": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。<a href=&#34;https://sspai.com/post/120372&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "一日一技｜借 ESP8266 实现 NAS 远程开机",
-          "source": "少数派",
-          "link": "https://sspai.com/post/117393",
-          "content": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。<a href=&#34;https://sspai.com/post/117393&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
-          "source": "少数派",
-          "link": "https://sspai.com/post/93614",
-          "content": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。<a href=&#34;https://sspai.com/post/93614&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -136,33 +136,33 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "cloudflare/security-audit-skill：cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings（JavaScript）",
+          "text": "zed-industries/gpui：zed-industries / gpui A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀（Rust）",
           "source": "GitHub",
-          "link": "https://github.com/cloudflare/security-audit-skill",
+          "link": "https://github.com/zed-industries/gpui",
           "content": ""
         },
         {
-          "text": "langbot-app/LangBot：langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica（Python）",
+          "text": "langbot-app/LangBot：langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica（Python）",
           "source": "GitHub",
           "link": "https://github.com/langbot-app/LangBot",
           "content": ""
         },
         {
-          "text": "koala73/worldmonitor：koala73 / worldmonitor Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.（TypeScript）",
+          "text": "BaaRai/ARTEX：BaaRai / ARTEX ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.（Go）",
           "source": "GitHub",
-          "link": "https://github.com/koala73/worldmonitor",
+          "link": "https://github.com/BaaRai/ARTEX",
           "content": ""
         },
         {
-          "text": "KKKKhazix/khazix-skills：KKKKhazix / khazix-skills 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents（Python）",
+          "text": "PathOfBuildingCommunity/PathOfBuilding-PoE2（Lua）",
           "source": "GitHub",
-          "link": "https://github.com/KKKKhazix/khazix-skills",
+          "link": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
           "content": ""
         },
         {
-          "text": "hindsightai/hindsight：hindsightai / hindsight Hindsight: Agent Memory That Learns（Python）",
+          "text": "cloudflare/security-audit-skill：cloudflare / security-audit-skill A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings（JavaScript）",
           "source": "GitHub",
-          "link": "https://github.com/hindsightai/hindsight",
+          "link": "https://github.com/cloudflare/security-audit-skill",
           "content": ""
         }
       ]
