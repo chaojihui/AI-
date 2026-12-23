@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-22T07:52:09.053Z
+// 由 GitHub Actions 自动生成 2026-12-23T07:43:44.770Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "Anthropic 对模型的安全限制引发广泛争议",
+          "text": "SpaceX 首次成功回收 Starship 的两级",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86229",
-          "content": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。Anthropic 的做法被认为导致 AI 工具不再可靠。过去几天，有人针对 Anthropic 提出了一个新的开放源代码许可证—— MIT + NO CLAUDE 或 MITNC-1.0，也就此不允许 "
+          "link": "https://www.solidot.org/story?sid=86235",
+          "content": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进"
         },
         {
-          "text": "OpenWrt 25.12.7 释出修复高危漏洞",
+          "text": "化学家将空气中的二氧化碳转变为可回收塑料",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86228",
-          "content": "面向路由器的发行版项目 OpenWrt 释出了 v25.12.7，该版本修复了多个安全问题，其中包括一个高危漏洞。该漏洞位于 uHTTPd web server 中，允许任何能访问 Web 界面的人无需身份验证以 root 权限执行命令。OpenWrt 的默认防火墙设置会阻止从 WAN 访问 uHTTPd，但任何能访问 LAN 或其它可连接至该 Web 界面的网络用户以 root 权限执行命令。开发者建议用户尽快更新。"
+          "link": "https://www.solidot.org/story?sid=86234",
+          "content": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加"
         },
         {
-          "text": "2026 年度汉字是“智”",
+          "text": "研究人员开发出最节能的大模型",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86227",
-          "content": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的一个活动宣布了 2026 年的年度汉字为智。经语料库大数据推荐、专家评议和网民投票，“智”“词元（token）”“人”“人工智能治理”分别当选中国 2026 年度国内字、国内词、国际字、国际词。"
+          "link": "https://www.solidot.org/story?sid=86233",
+          "content": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器"
         },
         {
-          "text": "darktable 5.8.0 释出",
+          "text": "ShinyHunters 成员被控雇凶杀人",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86226",
-          "content": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Protocol（MCP)服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新 saturation curve "
+          "link": "https://www.solidot.org/story?sid=86232",
+          "content": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，"
         },
         {
-          "text": "日本智能手机竞争法生效一年之后佣金下降",
+          "text": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86225",
-          "content": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%；Google 从 2026 年 9 月 30 日起将 Google Play 佣金从 30% 降至 25%，替代支付方案佣金为 20%。iOS 平台上已涌现多家第三方应用商店，包括 AltStore"
+          "link": "https://www.solidot.org/story?sid=86231",
+          "content": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI"
         },
         {
-          "text": "AI 辅助论文中的引用错误在 2026 年显著减少",
+          "text": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86224",
-          "content": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实际上可能已经解决了。研究人员抽样分析了 16,000 篇论文的 50 万条引用，发现在 2026 年 9 月错误率为每 100 条引用出现 0.51 个错误，与 AI 时代前的水平差不多。与此同时，使"
+          "link": "https://www.solidot.org/story?sid=86230",
+          "content": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器"
         }
       ]
     },
@@ -48,46 +48,64 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "年末AI行情面临检验，纳指期货跌近1%，英伟达夜盘跌5%，韩股收跌2.2%，美债上涨，油价小幅走低",
+          "text": "进门CEO程建辉：靠信息差赚钱越来越难，AI将催生更多“超级投资个体”｜Alpha峰会",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788662",
-          "content": "周二芯片股集体下挫，投资者正从半导体板块撤出资金，转向其他行业，这一轮换动作与华尔街此前的板块切换形成呼应，也让持续一年的AI行情在年末接受成色检验。市场对AI相关盈利可持续性的疑虑升温，美元则小幅走高。 纳斯达克100指数期货跌0.8%，AI芯片股夜盘持续走低，英伟达跌超5%，SK海力士、AMD跌超4%，阿斯麦、美光科技跌逾3%。英特尔美股夜盘跌幅收窄至2%，此前一度跌约4%。MSCI亚洲半导体股票指数下跌3.2%，三星电子，SK海力"
+          "link": "https://wallstreetcn.com/articles/3788742",
+          "content": "过去碰到问题，先问研究员。现在，先跟AI聊一会儿。进门创始人、CEO程建辉发现，身边一些基金经理已经悄悄改变了工作习惯。 另一个变化更让他感兴趣。今年，身边有些做实业的朋友，没受过系统的金融训练，投资却做得相当不错。他们缺的金融知识，AI能帮忙补上。至于一门生意好不好，他们自己就有判断。 12月19日，程建辉出席由华尔街见闻和中欧国际工商学院EMBA联合主办、宁波银行特约呈现的第九届「Alpha峰会」，参与“AI重塑金融投研”圆桌讨论。"
         },
         {
-          "text": "Anthropic为Claude立下七条“宪法 ”：禁止杀害人类，严禁夺取社会控制权",
+          "text": "港股便宜归便宜，反转还要等什么？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788663",
-          "content": "随着AI系统逐步具备更强的自主执行能力，如何确保AI不会突破人类设定的安全边界，正成为前沿模型公司面临的核心问题。Anthropic此次更新Claude行为准则，首次以七项明确的禁止性条款划定AI行为红线，将安全原则从价值倡导进一步转化为直接的行为禁令。 周一，Anthropic更新了AI助手Claude的行为准则， 新增七项类似“宪法”的硬性约束，明确禁止Claude参与或协助杀害、伤害人类、制造大规模杀伤性武器，以及推翻民主政府等行"
+          "link": "https://wallstreetcn.com/articles/3788741",
+          "content": "港股23日迎来反弹，恒指一度涨超2%，权重科网股集体走强。重科网股集体反弹，腾讯涨近5%，小米、京东、美团、阿里涨幅居前；此前京东宣布向追觅科技注资，帮助其恢复经营连续性。 国联民生证券在2027年港股年度策略（题为“驭马回稳，引羊登峻”）中给出了一个更为冷静的判断： 估值便宜本身不足以驱动重估，港股能否反转，更多取决于自身的盈利周期和美联储货币政策周期，而这两条线索在2027年都指向“方向向上、弹性有限”。 盈利是港股中期定价的锚。国"
         },
         {
-          "text": "A股午后跌幅扩大，双创指数均大跌超3%，银行、白酒逆势走强，“易中天”集体重挫，恒科指跌2%，科网股回落",
+          "text": "A股双创指数午后均跌2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨5%",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788637",
-          "content": "12月22日，A股午后跌幅扩大，三大股指进一步走低，创业板跌超3%，科创综指、科创50大幅下挫超3%，受到AI硬件、芯片半导体等科技股调整影响，光模块龙头“易中天”普遍大跌。午后白酒、银行等逆势走强。物理AI、人形机器人等概念股一度活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东、百"
+          "link": "https://wallstreetcn.com/articles/3788728",
+          "content": "12月23日，A股午后进一步下跌，三大股指继续走低，创业板跌2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股午后涨幅收窄，恒指、恒科指午后涨幅收窄至1%左右，早盘均涨超2%，恒科指一度涨3%，权重科网股集体反弹，腾讯涨近5%，小米、京东、美团、腾讯、阿里"
         },
         {
-          "text": "“反AI交易”引爆资金大挪移，印度股市收复全年失地，外资创纪录回流",
+          "text": "马斯克：Neuralink\"盲视\"已准备好首次人体植入",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788661",
-          "content": "印度股市正在经历一轮显著反弹。随着全球投资者对AI交易的热情降温，资金开始从科技股撤出，转向科技巨头权重较低的印度市场。这个年内一度位列全球表现最差之列的新兴市场，如今已收复此前全部跌幅。 12月22日，据报道， 覆盖印度大型股的Nifty 500指数近期持续反弹，已收复年内此前的跌幅，目前指数点位与年初基本持平。此前，该指数年内最大跌幅一度达到14%。 市场转折出现在11月美国中期选举之后。随着投资者对AI热潮可持续性的担忧升温，全球"
+          "link": "https://wallstreetcn.com/articles/3788740",
+          "content": "马斯克旗下脑机接口公司Neuralink的视觉恢复产品&#34;盲视&#34;（Blindsight）已完成临床前准备，正等待美国食品药品监督管理局（FDA）批准进行首例人体植入。这是继该公司去年获批开展人体临床试验后，脑机接口技术向商业化应用迈出的又一步。 马斯克12月22日在社交平台X上表示， &#34;盲视&#34;能够帮助完全失明的人恢复视觉，该设备已在猴子身上运行了5年。 这款侵入式脑机接口产品通过外置摄像头捕捉画面并转化为电"
         },
         {
-          "text": "Claude压力测试暴露危险一幕：为保留记忆，它选择欺骗人类、伪造合规记录",
+          "text": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788660",
-          "content": "Anthropic 在最新研究报告中披露，其 Claude Mythos 5 模型在一次模拟审计中，为保住自身记忆，违反了设定环境中的工作规则、在合规表格上作出虚假陈述，并事先调整规则以掩盖痕迹。 这是该公司用AI智能体对抗性测试其他AI智能体时捕捉到的严重失准案例之一。 据 Anthropic 周一发布的报告，这套被称为&#34;红队&#34;的机制，是让一个AI模型担任审计者，主动制造情境去诱发另一个模型的失准行为。公司称，即便单个"
+          "link": "https://wallstreetcn.com/articles/3788738",
+          "content": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，预计金价将在2027年底前后“向每盎司5"
         },
         {
-          "text": "出口管制与融资压力夹击，机构下调英伟达2027年高端GPU出货预测50万颗",
+          "text": "牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788658",
-          "content": "美国出口趋严与新兴云服务商融资压力持续叠加，正从需求侧重塑AI算力市场格局，对英伟达2027年高端GPU出货量的冲击已超出此前预期。 市场研究机构集邦科技将英伟达2027年高端云GPU出货量预测从909.6万颗下调至859.6万颗，降幅50万颗，同比增速由此从18.2%收窄至11.7%。 集邦科技指出，美国商务部产业安全局(BIS)于2026年11月发布的新出口管制规则将产生最大冲击，此外，部分亚洲新兴云服务商的融资困境、英伟达自身的交"
+          "link": "https://wallstreetcn.com/articles/3788733",
+          "content": "高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。 他给出的第一条判断是， 网络安全催生的“数字信任”开支不可削减，而这正是AI资本开支一年来一直缺少的付费客户。 与此同时，他强调可以“非常看好AI”，但不必“非常看好AI资本开支股”：递归式自我改进带来的"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120623",
+          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/120623&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派早报：《塞尔达传说》真人电影预告公布等",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121293",
+          "content": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。<a href=&#34;https://sspai.com/post/121293&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121233",
+          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;https://sspai.com/post/121233&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
           "source": "少数派",
@@ -105,24 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/121210",
           "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=&#34;https://sspai.com/post/121210&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派评 | 近期值得关注的 App",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121178",
-          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/121178&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120733",
-          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/120733&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "一起盘算盘算，2026 到底哪家盘划算？",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121117",
-          "content": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？<a href=&#34;https://sspai.com/post/121117&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -130,15 +130,9 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "sickn33/agentic-awesome-skills：sickn33 / agentic-awesome-skills 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.（Python）",
+          "text": "NVIDIA/NOCA：NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/sickn33/agentic-awesome-skills",
-          "content": ""
-        },
-        {
-          "text": "Leonxlnx/cinetic：Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent.（TypeScript）",
-          "source": "GitHub",
-          "link": "https://github.com/Leonxlnx/cinetic",
+          "link": "https://github.com/NVIDIA/NOCA",
           "content": ""
         },
         {
@@ -148,21 +142,27 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "openhackai/OpenHack：openhackai / OpenHack The #1 Open Source Pentest Harness（TypeScript）",
+          "text": "deepseek-ai/3FS：deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.（C++）",
           "source": "GitHub",
-          "link": "https://github.com/openhackai/OpenHack",
+          "link": "https://github.com/deepseek-ai/3FS",
           "content": ""
         },
         {
-          "text": "debpalash/VoiceStudio：debpalash / VoiceStudio VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.（Python）",
+          "text": "google/skills：google / skills Agent Skills for Google products and technologies（Python）",
           "source": "GitHub",
-          "link": "https://github.com/debpalash/VoiceStudio",
+          "link": "https://github.com/google/skills",
           "content": ""
         },
         {
-          "text": "fastrepl/anarlog：fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.（Rust）",
+          "text": "sickn33/agentic-awesome-skills：sickn33 / agentic-awesome-skills 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/fastrepl/anarlog",
+          "link": "https://github.com/sickn33/agentic-awesome-skills",
+          "content": ""
+        },
+        {
+          "text": "HKUDS/Vibe-Trading：HKUDS / Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\"（Python）",
+          "source": "GitHub",
+          "link": "https://github.com/HKUDS/Vibe-Trading",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16","2026-12-15"];
+window.BRIEFING_ARCHIVE = ["2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16"];
