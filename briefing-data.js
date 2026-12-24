@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-23T07:43:44.770Z
+// 由 GitHub Actions 自动生成 2026-12-24T07:47:23.087Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "SpaceX 首次成功回收 Starship 的两级",
+          "text": "我们开始像 AI 聊天机器人那样说话？",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86235",
-          "content": "SpaceX 首次在单次任务中成功回收了 Starship 火箭的助推器和上面级。SpaceX 首先在火箭发射不到 7 分钟后捕获了助推器 Super Heavy booster，然后在发射 22 小时后捕获了上面级 Ship 43。Ship 43 在完成部署 24 颗 Starlink V3 卫星后继续在轨道上飞行了超过 22 小时，直到与发射基地 Starbase 对齐，然后启动 6 台 Raptor 引擎中的一台执行离轨点火重新进"
+          "link": "https://www.solidot.org/story?sid=86242",
+          "content": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.7 万小时的播客节目中的出现频率。他们发现，被早期 AI 模型过度使用的词汇，自 2022 年 11 月下旬 ChatGPT 问世后，在人类"
         },
         {
-          "text": "化学家将空气中的二氧化碳转变为可回收塑料",
+          "text": "循环神经网络又要回来了",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86234",
-          "content": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应用依然十分有限。现在他的一名博士生 Takuzo Aida 可能找到了改变现状的方法。他领导的团队在《科学》上发表一项研究，他们发现了一种化学反应能在室温下几秒钟内合成塑料。该过程无需催化剂、加热或加"
+          "link": "https://www.solidot.org/story?sid=86241",
+          "content": "2017 年一篇关于 Transformer 架构的论文彻底改变了 AI 行业。Transformer 是语言模型的核心，ChatGPT 中的 T 指的就是 Transformer。在 Transformer 前处理文本等数据序列的标准方法是循环机制。Transformer 论文认为可以完全摒弃循环。但最近令人惊讶的事情是循环又要回来了。在循环神经网络中，系统会逐个处理数据。每处理一个都会更新自身内部状态，利用该状态指导后续响应；在生成"
         },
         {
-          "text": "研究人员开发出最节能的大模型",
+          "text": "子宫内并非漆黑一片",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86233",
-          "content": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有 27 亿参数的传统大模型仅为了生成并存储下一个 token 就需要进行大约 27 亿次乘法运算，而生成每一个后续 token 时这一过程又会重复一遍。研究人员受到人脑处理信息方法的启发，用神经形态机器"
+          "link": "https://www.solidot.org/story?sid=86240",
+          "content": "根据发表在《Journal of the Royal Society Interface》期刊上的一项研究，子宫内并非我们想象的完全漆黑一片。在不影响胎儿的前提下获得子宫内部的第一手数据几乎不可能，但研究人员已展示胎儿能对透过母体腹部的光线做出行为反应。动物研究也表明光线在眼睛发育中发挥重要作用。在最新研究中，新西兰 Waikato 大学团队运用蒙特卡洛模拟进行建模，调查了七种可见光波长，测试了不同的光照方式，甚至还考虑了妊娠早期和晚期"
         },
         {
-          "text": "ShinyHunters 成员被控雇凶杀人",
+          "text": "法官裁决索尼无需向 PS5 买家退还关税",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86232",
-          "content": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组织的创始成员——23 岁的 Adel Zohair El Mainy 和 28 岁的 Raphael Lenoir，他们都是法国公民，在 2025 年 6 月被捕。Van der Stap 有过前科，"
+          "link": "https://www.solidot.org/story?sid=86239",
+          "content": "索尼将获得 5 亿美元的关税退款，法官裁定，索尼无需将这笔钱分给多掏了数百美元购买 PS5 游戏机的消费者。去年美国在全球大规模征收关税，索尼等公司据此提高了相关产品的售价。今年 2 月美国最高法院裁决征收关税违法，索尼等公司随后起诉美国政府要求退还关税。而玩家们则随后对任天堂、微软和索尼等公司提起集体诉讼，想要获得部分退还的关税。索尼预计将会获得 5.08 亿美元的关税退款，大部分退款将交给游戏部门。索尼律师表示：“为自愿购买的消费品"
         },
         {
-          "text": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+          "text": "Clint Eastwood 去世，享年 96 岁",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86231",
-          "content": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI"
+          "link": "https://www.solidot.org/story?sid=86238",
+          "content": "Clint Eastwood 于周二在加州 Carmel 的家中去世，享年 96 岁。他曾是牛仔，也是孤胆英雄与男性阳刚气质的银幕化身。他一路从演员转型为奥斯卡获奖导演，以冷峻、沉稳的影像风格，深入探寻美国社会中浸染着血色与暴力的历史和现实。在好莱坞长达半个多世纪的岁月里，他始终是一位极具标志性的人物。作为演员、导演、制片人，偶尔也为电影创作配乐，他的职业履历堪称辉煌。他的导演风格简洁而凌厉，拍摄时很少反复重拍。他曾表示，自己所做的其实"
         },
         {
-          "text": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+          "text": "国际空间站冷却泵故障，将执行紧急太空行走更换",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86230",
-          "content": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的、未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月（2022 年 10 月至 2024 年 6 月）。原告在法庭动议中指出，Meta 一度动用了逾 2000 台 AWS 服务器"
+          "link": "https://www.solidot.org/story?sid=86237",
+          "content": "国际空间站有两套冷却液循环管路系统，本周一（12 月 21 日）其中之一 Loop B 发生故障，重启该系统冷却泵的尝试未获成功。Loop A 目前工作正常。但失去 Loop B 意味着空间站冷却系统失去了冗余，一旦 Loop A 也发生故障，空间站上的宇航员将需要紧急撤离。冷却液循环管路对空间站运行至关重要，因为国际空间站处于真空太空环境中，无法通过其它方式散热。NASA 周二透露它计划执行最多三次太空行走任务去更换冷却泵。第一次太空"
         }
       ]
     },
@@ -48,46 +48,70 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "进门CEO程建辉：靠信息差赚钱越来越难，AI将催生更多“超级投资个体”｜Alpha峰会",
+          "text": "小米7.79亿港元“抄底”中创新航，锁定核心电池供应商",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788742",
-          "content": "过去碰到问题，先问研究员。现在，先跟AI聊一会儿。进门创始人、CEO程建辉发现，身边一些基金经理已经悄悄改变了工作习惯。 另一个变化更让他感兴趣。今年，身边有些做实业的朋友，没受过系统的金融训练，投资却做得相当不错。他们缺的金融知识，AI能帮忙补上。至于一门生意好不好，他们自己就有判断。 12月19日，程建辉出席由华尔街见闻和中欧国际工商学院EMBA联合主办、宁波银行特约呈现的第九届「Alpha峰会」，参与“AI重塑金融投研”圆桌讨论。"
+          "link": "https://wallstreetcn.com/articles/3788829",
+          "content": "小米集团以约 7.79亿港元 入股中创新航，持股比例约4%。此举将双方关系从战略合作协议推进至股权绑定层面，市场视之为小米锁定核心电池供应商的实质性举动。 根据中创新航12月24日披露的公告，公司已于12月23日与认购人Green Better Limited签订认购协议， 拟发行73,845,900股H股，认购价为每股10.55港元 。Green Better Limited为小米集团的全资子公司。交易完成后，小米合计耗资约7.79亿"
         },
         {
-          "text": "港股便宜归便宜，反转还要等什么？",
+          "text": "特朗普准备否决MATCH法案？预测市场押注概率升至65%",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788741",
-          "content": "港股23日迎来反弹，恒指一度涨超2%，权重科网股集体走强。重科网股集体反弹，腾讯涨近5%，小米、京东、美团、阿里涨幅居前；此前京东宣布向追觅科技注资，帮助其恢复经营连续性。 国联民生证券在2027年港股年度策略（题为“驭马回稳，引羊登峻”）中给出了一个更为冷静的判断： 估值便宜本身不足以驱动重估，港股能否反转，更多取决于自身的盈利周期和美联储货币政策周期，而这两条线索在2027年都指向“方向向上、弹性有限”。 盈利是港股中期定价的锚。国"
+          "link": "https://wallstreetcn.com/articles/3788826",
+          "content": "据 央视新闻 ，美东时间2026年12月21日，美国国会审议通过《2026年出口管制现代化法案》，涵盖此前《硬件技术控制多边协同法案》（MATCH法案）、《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》以及《2018年出口管制改革法》修订法案等内容。 在法案送达白宫后，特朗普态度趋于强硬，否决信号持续释放。预测市场最新数据显示， 市场押注特朗普否决该法案的概率已升至65% 。 据华尔街见闻文章此前写道，彭博社称，特朗普"
         },
         {
-          "text": "A股双创指数午后均跌2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨5%",
+          "text": "暴涨300%后，存储芯片将迎大跌？高盛：AI推高的通胀将在2028年转为“通缩”",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788728",
-          "content": "12月23日，A股午后进一步下跌，三大股指继续走低，创业板跌2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股午后涨幅收窄，恒指、恒科指午后涨幅收窄至1%左右，早盘均涨超2%，恒科指一度涨3%，权重科网股集体反弹，腾讯涨近5%，小米、京东、美团、腾讯、阿里"
+          "link": "https://wallstreetcn.com/articles/3788823",
+          "content": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储芯片是决定AI通胀走向及消费电子调价的最"
         },
         {
-          "text": "马斯克：Neuralink\"盲视\"已准备好首次人体植入",
+          "text": "小米加码中创新航，雷军握紧电池主动权",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788740",
-          "content": "马斯克旗下脑机接口公司Neuralink的视觉恢复产品&#34;盲视&#34;（Blindsight）已完成临床前准备，正等待美国食品药品监督管理局（FDA）批准进行首例人体植入。这是继该公司去年获批开展人体临床试验后，脑机接口技术向商业化应用迈出的又一步。 马斯克12月22日在社交平台X上表示， &#34;盲视&#34;能够帮助完全失明的人恢复视觉，该设备已在猴子身上运行了5年。 这款侵入式脑机接口产品通过外置摄像头捕捉画面并转化为电"
+          "link": "https://wallstreetcn.com/articles/3788824",
+          "content": "12月24日早间，中创新航（03931.HK）公告称，公司拟向小米集团全资子公司Green Better Limited配发7384.59万股新H股，占扩大后总股本约4.00%。小米拟出资约7.79亿港元（约合人民币6.66亿元）。算上湖北小米长江产业基金此前持股，若交易完成，小米系合计持股将由1.78%升至5.71%。 本次认购价每股10.55港元，与12月23日收盘价持平，小米同时自愿锁仓12个月。对照中创新航2022年10月38港"
         },
         {
-          "text": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
+          "text": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788738",
-          "content": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，预计金价将在2027年底前后“向每盎司5"
+          "link": "https://wallstreetcn.com/articles/3788812",
+          "content": "以恶搞起家的播客TBPN，凭借独特的“F1赞助模式”和极度垂直的高净值受众，摒弃了传统的流量变现套路，仅用数月便实现百万日均播放量，并在核心受众群中实现了对传统商业电视网络的超越。 12月23日，Founders播客主持人David Senra 对话科技商业直播节目 TBPN 联合创始人Jordi Hays与John Coogan，拆解了这档节目的操盘路径。 如今创作者经济与科技播客正卡在一道隐蔽的变现天花板上。受头部早期形态的影响，行"
         },
         {
-          "text": "牙膏比科技还贵？必需消费品估值21倍、科技股仅13倍，大摩Wilson列出2027年十条判断",
+          "text": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788733",
-          "content": "高盛合伙人Mark Wilson在年末《Weekly Mash》中列出2027年十条判断，核心指向两件事：AI资本开支的付费方问题，以及由此形成的极端估值分化——全球必需消费品远期市盈率为20.8倍，已高于超大规模云厂商的19.5倍。 他给出的第一条判断是， 网络安全催生的“数字信任”开支不可削减，而这正是AI资本开支一年来一直缺少的付费客户。 与此同时，他强调可以“非常看好AI”，但不必“非常看好AI资本开支股”：递归式自我改进带来的"
+          "link": "https://wallstreetcn.com/articles/3788816",
+          "content": "上个月刚刚在纳斯达克敲钟的Anthropic，成为全球首家公开上市的前沿AI巨头。短短一个月后，它已经冲进纳斯达克100指数，市值站上约2万亿美元。 就是这样一家站在全球AI竞赛最前沿的上市公司，本周揭开了自己内部真实的运作方式。在这家公司的办公室里，坐着约5300名人类员工，但真正日夜连轴转的， 是一个规模比人类员工大10倍的“AI影子公司”。 公司大部分代码已经由智能体编写，51%的AI研发由AI主导，有的监督团队研究员甚至好几个月"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121024",
+          "content": "祝你能找到内心当中的平和与安宁。<a href=&#34;https://sspai.com/post/121024&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121384",
+          "content": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。<a href=&#34;https://sspai.com/post/121384&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120381",
+          "content": "目标就是用来实现的。计划就是用来完成的。<a href=&#34;https://sspai.com/post/120381&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+          "source": "少数派",
+          "link": "https://sspai.com/post/119597",
+          "content": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。<a href=&#34;https://sspai.com/post/119597&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
           "source": "少数派",
@@ -99,30 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/121293",
           "content": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。<a href=&#34;https://sspai.com/post/121293&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121233",
-          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;https://sspai.com/post/121233&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-          "source": "少数派",
-          "link": "https://sspai.com/post/120416",
-          "content": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。<a href=&#34;https://sspai.com/post/120416&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "回顾 2026 这一年，我的远程工作、开源与商业化",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121051",
-          "content": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？<a href=&#34;https://sspai.com/post/121051&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121210",
-          "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=&#34;https://sspai.com/post/121210&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -130,39 +130,39 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "NVIDIA/NOCA：NVIDIA / NOCA NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.（Python）",
+          "text": "mlflow/mlflow：mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/NVIDIA/NOCA",
+          "link": "https://github.com/mlflow/mlflow",
           "content": ""
         },
         {
-          "text": "google/GNM：google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head.（Python）",
+          "text": "pydantic/pydantic：pydantic / pydantic Data validation using Python type hints（Python）",
           "source": "GitHub",
-          "link": "https://github.com/google/GNM",
+          "link": "https://github.com/pydantic/pydantic",
           "content": ""
         },
         {
-          "text": "deepseek-ai/3FS：deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads.（C++）",
+          "text": "apache/kafka：apache / kafka Apache Kafka - A distributed event streaming platform（Java）",
           "source": "GitHub",
-          "link": "https://github.com/deepseek-ai/3FS",
+          "link": "https://github.com/apache/kafka",
           "content": ""
         },
         {
-          "text": "google/skills：google / skills Agent Skills for Google products and technologies（Python）",
+          "text": "solidjs/solid：solidjs / solid A declarative, efficient, and flexible JavaScript library for building user interfaces.（TypeScript）",
           "source": "GitHub",
-          "link": "https://github.com/google/skills",
+          "link": "https://github.com/solidjs/solid",
           "content": ""
         },
         {
-          "text": "sickn33/agentic-awesome-skills：sickn33 / agentic-awesome-skills 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.（Python）",
+          "text": "sveltejs/svelte：sveltejs / svelte web development for the rest of us（JavaScript）",
           "source": "GitHub",
-          "link": "https://github.com/sickn33/agentic-awesome-skills",
+          "link": "https://github.com/sveltejs/svelte",
           "content": ""
         },
         {
-          "text": "HKUDS/Vibe-Trading：HKUDS / Vibe-Trading \"Vibe-Trading: Your Personal Trading Agent\"（Python）",
+          "text": "golang/go：golang / go The Go programming language（Go）",
           "source": "GitHub",
-          "link": "https://github.com/HKUDS/Vibe-Trading",
+          "link": "https://github.com/golang/go",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17","2026-12-16"];
+window.BRIEFING_ARCHIVE = ["2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19","2026-12-18","2026-12-17"];
