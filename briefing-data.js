@@ -1,11 +1,29 @@
-// 由 GitHub Actions 自动生成 2026-12-26T07:42:09.700Z
+// 由 GitHub Actions 自动生成 2026-12-27T07:40:41.355Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sections": [
     {
       "title": "AI发展",
       "items": [
+        {
+          "text": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86264",
+          "content": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各"
+        },
+        {
+          "text": "科学家发现幽门螺杆菌天然抗体",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86263",
+          "content": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门"
+        },
+        {
+          "text": "孟加拉国麻疹疫情致 1468 人死亡",
+          "source": "Solidot",
+          "link": "https://www.solidot.org/story?sid=86261",
+          "content": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有"
+        },
         {
           "text": "Freenet 1.0 释出",
           "source": "Solidot",
@@ -23,24 +41,6 @@ window.BRIEFING_DATA = {
           "source": "Solidot",
           "link": "https://www.solidot.org/story?sid=86258",
           "content": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。"
-        },
-        {
-          "text": "Solaris 11.4 将成为甲骨文唯一支持的版本",
-          "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86257",
-          "content": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支持到 2027 年 1 月，而 Solaris 11.4 将一直支持到 2037 年。这意味着 Solaris 10 和 11.3 用户如果"
-        },
-        {
-          "text": "招商银行否认客户信息泄漏",
-          "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86256",
-          "content": "财新网报道，暗网监测账号 DarkWebInformer 披露，一名卖家 12 月 23 日在暗网出售 2.3 亿招商银行的数据库，标价 780 美元。卖家声称，这批数据包含姓名、手机号码、身份证号码、开户行、账户余额，以及账单、支付和交易记录等信息。卖家还附上一份样本，列出两笔据称属于同一名客户、发生于今年 9月 的交易。招商银行随后回应说“正在核查中”。当天中午，招商银行首席科技官周天虹告诉财新，“已核实，全部是假数据”，“否则也不"
-        },
-        {
-          "text": "2026 年日本网络攻击受害数两倍多于 2025 年",
-          "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86255",
-          "content": "安全公司趋势科技称，截至 12 月 15 日日本国内企业和地方政府公布的 2026 年网络攻击受害事件为 1285 起，达到上年的两倍以上。该公司负责人分析称：“滥用人工智能（AI）的现象已十分广泛，导致攻击速度加快且数量急剧增加。”相比下 2024 年为 645 起，2025 年为 594 起。从 2026 年的月份数据来看，10 月以 269 起居首，11 月紧随其后为 257 起。自 2024 年开始统计以来，截至今年 9 月，单"
         }
       ]
     },
@@ -48,40 +48,40 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "人民日报三谈警惕所谓“经济寒冬论”：“工作不好找？”强身健体找准新动向",
+          "text": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788969",
-          "content": "近日，人民日报接连刊发三篇文章，谈论“警惕所谓‘经济寒冬论’流感病毒”。 该报在评论中称，新旧动能转换带来就业结构调整，部分群体短期内难以适应，相关感受值得认真对待。同时，应防止“裁员潮”“失业潮”等说法加剧焦虑。 从总量看，就业保持稳定，并与经济增长同向而行。文章援引数据称，2026年前三季度全国城镇调查失业率平均为5.2%，城镇新增就业1052万人，完成全年目标的87.7%。 针对市场关注的技术冲击，评论认为，AI在加速替代简单、重"
+          "link": "https://wallstreetcn.com/articles/3788990",
+          "content": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响"
         },
         {
-          "text": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
+          "text": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3782813",
-          "content": "本文来自华尔街见闻，欢迎下载APP查看更多"
+          "link": "https://wallstreetcn.com/articles/3788988",
+          "content": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自"
         },
         {
-          "text": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
+          "text": "全球房地产都在崩盘",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788968",
-          "content": "AI正在让视频生产变得更便宜，但省下的成本未必会成为制作方的利润。随着生成能力普及，产业价值有望进一步向稀缺的IP、用户注意力和平台集中。 华泰研究在2026年12月25日发布的报告中，就2027年AI视频产业提出十大预测。该机构测算， 若2027年入门档模型API价格较2026年11月下降50%，生成100分钟视频的API费用有望降至480元。 内容端的回报压力已经显现。据澎湃新闻报道，国内AI短剧万次播放收益由2025年的30至10"
+          "link": "https://wallstreetcn.com/articles/3788987",
+          "content": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价"
         },
         {
-          "text": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+          "text": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788913",
-          "content": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。 这一年的起落足够剧烈。据国信证券复盘，上半年，受益于海外算力订单的通信行业累计上涨74%；从年中到11月20日，这个曾经的领涨行业又跌去58%。其间，海外云厂商仍在扩建数据中心，中国供应商仍在交付订单，资本市场对这些订单的定价却已发生变化。上半年，投资者看的是算力有多紧缺、产能多久能交付。到了下半年，随"
+          "link": "https://wallstreetcn.com/articles/3788986",
+          "content": "SK海力士正加快下一代AI内存布局，以应对客户需求变化，并巩固其在高带宽内存（HBM）市场的领先地位。 12月27日， SK海力士宣布，已完成HBM4E开发并启动量产，首发产品为基于32Gb DRAM的8层堆叠版本。公司表示，客户对HBM容量和堆叠层数的需求正转向8层32GB产品，因而提前推进相关产品量产。 据路透报道，作为英伟达供应商，SK海力士此举也意在应对三星电子在AI数据中心关键零部件供应领域日益激烈的竞争。公司称，提前量产使其"
         },
         {
-          "text": "明年美国电力行业会如何？盯着SpaceX就行了",
+          "text": "大摩2027年度展望：11大主题与1个交易",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788965",
-          "content": "2027年美国电力与工业板块的最大变量，可能是一家公司的采购单。SpaceX能否兑现算力扩张计划并持续买电，将左右设备订单、价格走势和市场对AI交易的信心。 Jefferies在12月24日发布的研报中预计， SpaceX明年将新增约10 GW数据中心设施负荷，约占全市场27 GW新增规模的37%。该行认为，SpaceX是近期最值得关注的单一电力买家，其目标能否落地，是相关板块估值重估的关键。 最新动向显示采购仍在加码。一份空气许可申请"
+          "link": "https://wallstreetcn.com/articles/3788985",
+          "content": "AI投资热潮正在重塑全球资本市场，但算力扩张能否持续，最终取决于电力供应、融资能力与商业回报能否形成正向循环。随着基础设施瓶颈日益突出，AI已不仅是科技行业的增长主题，更成为影响能源、信贷、企业盈利和资本市场走势的系统性变量。 据ZeroHedge报道，摩根士丹利全球股票咨询与客户覆盖主管Nick Savone于平安夜向客户发送了一份89页的年度展望，提出11个全球投资主题，其中7个直接聚焦AI，另有2个与AI相关，仅国防和数字资产相对"
         },
         {
-          "text": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破",
+          "text": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788966",
-          "content": "如果将时间拨回一年前，ChatGPT还是人工智能的代名词，市场担忧Anthropic过于专注编程和企业客户，讨论AI智能体（Agent）能做什么时，人们最常举的例子还是订机票和酒店。 短短一年后，AI已经能够独立承担复杂的知识工作，Anthropic前三季度营收突破300亿美元，马斯克将SpaceX带入AI基础设施的竞争，黄仁勋则经历了离职与回归的戏剧性风波。与此同时，中国大模型正以接近全球最前沿水平的技术能力，加速改变AI行业的竞争格"
+          "link": "https://wallstreetcn.com/articles/3788982",
+          "content": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 下周迎来2026年收官时刻，见闻财经日历提醒下周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月2日；摩尔线程MDC开发者大会下周二开幕，国产算力进展迎来检验。 三是年末行情。 下周全球美股、中国市场仅"
         }
       ]
     },
@@ -130,27 +130,15 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "ccch1mneyyy/dsh-Go：ccch1mneyyy / dsh-Go dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。（Dart）",
+          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达（Python）",
           "source": "GitHub",
-          "link": "https://github.com/ccch1mneyyy/dsh-Go",
+          "link": "https://github.com/Thysrael/Horizon",
           "content": ""
         },
         {
-          "text": "google-gemini/demolab：google-gemini / demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos（JavaScript）",
+          "text": "0x0funky/agent-sprite-forge：0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/google-gemini/demolab",
-          "content": ""
-        },
-        {
-          "text": "alibaba/open-code-review：alibaba / open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.（Go）",
-          "source": "GitHub",
-          "link": "https://github.com/alibaba/open-code-review",
-          "content": ""
-        },
-        {
-          "text": "mlflow/mlflow：mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.（Python）",
-          "source": "GitHub",
-          "link": "https://github.com/mlflow/mlflow",
+          "link": "https://github.com/0x0funky/agent-sprite-forge",
           "content": ""
         },
         {
@@ -160,9 +148,21 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
+          "text": "google/or-tools：google / or-tools Google's Operations Research tools:（C++）",
+          "source": "GitHub",
+          "link": "https://github.com/google/or-tools",
+          "content": ""
+        },
+        {
           "text": "kalil0321/reverse-api-engineer：kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.（Python）",
           "source": "GitHub",
           "link": "https://github.com/kalil0321/reverse-api-engineer",
+          "content": ""
+        },
+        {
+          "text": "anthropics/claude-code-action（TypeScript）",
+          "source": "GitHub",
+          "link": "https://github.com/anthropics/claude-code-action",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20","2026-12-19"];
+window.BRIEFING_ARCHIVE = ["2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20"];
