@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-27T07:40:41.355Z
+// 由 GitHub Actions 自动生成 2026-12-28T08:43:06.685Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "仓颉输入法发明人朱邦复去世，享年 89 岁",
+          "text": "自然网站因网络攻击下线四天",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86264",
-          "content": "中文终端、仓颉输入法、汉卡的发明人朱邦复于 12 月 25 日去世，享年 89 岁。他于 1937 年出生于湖北黄冈，1950 年迁台，1961 年毕业于省立农学院农艺系，在出版社工作期间开始关注中文印刷技术，致力于改良中文印刷排版技术，1976 年发明仓颉输入法，1980 年与宏碁共同发表首部具有“中文操作系统、中文编程语言、中文套装软件”之中文电脑—天龙中文电脑，因中文电脑太昂贵而开发了廉价的汉卡。他还宣布放弃仓颉输入法专利权，让各"
+          "link": "https://www.solidot.org/story?sid=86274",
+          "content": "全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。中断始于 12 月 24 日，此次故障影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，这些平台"
         },
         {
-          "text": "科学家发现幽门螺杆菌天然抗体",
+          "text": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86263",
-          "content": "胃癌每年新发病例约 100 万例，且确诊时往往已处于晚期。大多数胃癌与幽门螺杆菌感染有关，其导致的慢性感染可能演变为十二指肠溃疡和癌症。虽然幽门螺杆菌可以用抗生素治疗，但没有严重症状的携带者常常不会采取行动，频繁使用抗生素也会导致耐药性问题。寻找不依赖抗生素的新预防策略，一直是胃肠病学和肿瘤研究的重要方向。发表在《科学转化医学》（Science Translational Medicine）杂志上的两项研究揭示了人体免疫系统天然抵御幽门"
+          "link": "https://www.solidot.org/story?sid=86273",
+          "content": "科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T 细胞能维持更长时间的活性，增殖速度更快，且能更有效锁定并攻击癌细胞。这种转化不"
         },
         {
-          "text": "孟加拉国麻疹疫情致 1468 人死亡",
+          "text": "日本丙午年迷信如何在几十年后产生影响",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86261",
-          "content": "麻疹在全球卷土重来，其中孟加拉国的疫情最为严重。根据 WHO 的数据，孟加拉国今年报告了 313,148 例病例，其中 1468 例死亡病例；死亡病例中 5 岁以下儿童占到了 94%。为何孟加拉国麻疹疫情如此严重？《科学》报道，一个重要原因是前政府下台临时政府成立之后疫苗采购和分发系统瘫痪。来自 WHO、孟加拉国卫生部等机构组成的独立调查小组报告，在革命发生时孟加拉国的疫苗接种覆盖率已经没有达标，临时政府的失误则进一步恶化了疫苗问题，有"
+          "link": "https://www.solidot.org/story?sid=86272",
+          "content": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人"
         },
         {
-          "text": "Freenet 1.0 释出",
+          "text": "Claude 客户端包含类木马的功能",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86260",
-          "content": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代"
+          "link": "https://www.solidot.org/story?sid=86271",
+          "content": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。An"
         },
         {
-          "text": "好奇号漫游车创造火星表面运行时长记录",
+          "text": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86259",
-          "content": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，"
+          "link": "https://www.solidot.org/story?sid=86270",
+          "content": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔"
         },
         {
-          "text": "肯德基日本 1700 万 App 会员信息泄漏",
+          "text": "三省堂年度词是被 AI 超越的 Gyurareru",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86258",
-          "content": "肯德基日本披露其使用的云端数据分析服务于 12 月 18 日遭遇第三方非法访问，1745 万 App 会员信息泄漏。泄漏的信息包括：会员编号、姓名（片假名、部分汉字）、电话号码、出生日期、电子邮箱地址（部分客户）、肯德基卡（预付卡）卡号及密码（PIN 码）、外部服务的关联信息（Ponta 会员 ID、V会员编号 / 仅限部分客户）等。肯德基未保存信用卡号，因此不存在信用卡号外泄的情况。考虑到肯德基卡可能会被盗用，它停用了该卡的部分功能。"
+          "link": "https://www.solidot.org/story?sid=86269",
+          "content": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲"
         }
       ]
     },
@@ -48,40 +48,40 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "PIMCO年末重磅报告：万亿美元AI融资盛宴背后，谁在赚钱、谁在买单？",
+          "text": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788990",
-          "content": "万亿美元AI融资盛宴仍在升温，但这场资本狂潮的收益与成本，正在产业链不同环节之间加速分化。 芯片供应商受益于旺盛的AI基础设施需求，现金流持续改善；超大规模云厂商则承担着巨额资本开支，自由现金流承压，融资需求与成本同步上升。 12月21日，PIMCO投资组合经理Lotfi Karoui发布2026年末信用市场展望报告，以11张图表复盘全年市场变化并前瞻2027年。报告指出 ，AI融资规模激增不仅正在重塑企业现金流和融资格局，也已成为影响"
+          "link": "https://wallstreetcn.com/articles/3789041",
+          "content": "台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案， 先进制程涨幅预计约为5%至10% ，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。 据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未来四年台积电的定价能力仍不是主要问题，真正值得关注的是产能扩张速度、美国出口管制政策以及市场需求变化。 台积电方面此前"
         },
         {
-          "text": "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？",
+          "text": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788988",
-          "content": "AI基础设施投资热潮仍在持续，但巨额资本开支正给科技巨头带来越来越沉重的现金流压力。随着数据中心、芯片和算力基础设施投入不断增加，科技巨头的经营现金流已难以覆盖投资支出，融资需求也随之攀升。 摩根大通最新发布的报告显示， Alphabet、亚马逊、Meta、SpaceX、微软和甲骨文六家公司2026年至2028年合计自由现金流缺口约9300亿美元，其中2027年缺口最大，达到4750亿美元。该行预计，六家公司要到2029年才能实现合计自"
+          "link": "https://wallstreetcn.com/articles/3789040",
+          "content": "美国对古巴的施压已从制裁和燃料封锁升级为军事打击。特朗普政府再度动用军事力量，美古对峙风险急剧上升。 据 新华社 ， 美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。 古巴一直在哈瓦那港建造、组装和测试各类攻击型无人机，“这些无人机可能直接威胁美国”。 据新华社报道， 特朗普称，美军对古巴的打击取得“完全成功” ，所有进攻性"
         },
         {
-          "text": "全球房地产都在崩盘",
+          "text": "50余家支付机构被AI黑客入侵，东方证券：安全从“成本项”变刚需、网安开支将持续抬升",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788987",
-          "content": "全球楼市正经历有相关记录以来持续时间最长的实际价格下行。借贷成本上升、通胀反弹持续侵蚀购房负担能力，全球房地产市场的复苏势头再度受挫。 据英国《金融时报》12月26日报道，国际清算银行（BIS）最新数据显示， 今年第二季度，经通胀调整的全球住宅价格同比下跌1.5%，为2023年以来最大跌幅。至此，全球实际房价已连续16个季度同比下滑，创下BIS自2008年有相关记录以来最长连跌周期。 美国、加拿大、英国和澳大利亚等多个主要市场均面临房价"
+          "link": "https://wallstreetcn.com/articles/3789039",
+          "content": "AI驱动的网络攻击近期突穿企业资金通道，暴露出传统防御体系的脆弱性。 在威胁激增的催化下，网络安全产业的经济价值正面临根本性重估，其角色正加速从被动的合规成本项，转变为保障核心业务连续性的刚需底座。 12月28日早盘， A股网络安全与量子科技概念股再度走强 ，天融信，麒麟信安，永信至诚等个股涨幅居前。市场的敏锐反应直接源于一则行业突发事件： 国内50余家第三方支付机构的银企直连业务端口及相关结算账户，遭到黑客借助AI工具发起的入侵 。 "
         },
         {
-          "text": "SK海力士抢跑HBM4E！三星加速追赶，英伟达下一代AI芯片成关键变量",
+          "text": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788986",
-          "content": "SK海力士正加快下一代AI内存布局，以应对客户需求变化，并巩固其在高带宽内存（HBM）市场的领先地位。 12月27日， SK海力士宣布，已完成HBM4E开发并启动量产，首发产品为基于32Gb DRAM的8层堆叠版本。公司表示，客户对HBM容量和堆叠层数的需求正转向8层32GB产品，因而提前推进相关产品量产。 据路透报道，作为英伟达供应商，SK海力士此举也意在应对三星电子在AI数据中心关键零部件供应领域日益激烈的竞争。公司称，提前量产使其"
+          "link": "https://wallstreetcn.com/articles/3789034",
+          "content": "亚马逊旗下AI健康助手在一项安全测试中被诱导绕过防护，披露了内部专有信息和潜在漏洞，让掌握大量敏感用户数据的企业在部署AI智能体时面临的网络风险进一步显现。 据英国《金融时报》12月28日报道，以色列特拉维夫网络安全初创公司Rein Security成功操纵了亚马逊的Health AI助手。该工具按指令描述了自身程序代码， 指出可能被黑客利用的缺陷，还给出了修复建议 ，其中一项漏洞据其称会暴露患者的身份识别号码等信息。 Rein并未利用"
         },
         {
-          "text": "大摩2027年度展望：11大主题与1个交易",
+          "text": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788985",
-          "content": "AI投资热潮正在重塑全球资本市场，但算力扩张能否持续，最终取决于电力供应、融资能力与商业回报能否形成正向循环。随着基础设施瓶颈日益突出，AI已不仅是科技行业的增长主题，更成为影响能源、信贷、企业盈利和资本市场走势的系统性变量。 据ZeroHedge报道，摩根士丹利全球股票咨询与客户覆盖主管Nick Savone于平安夜向客户发送了一份89页的年度展望，提出11个全球投资主题，其中7个直接聚焦AI，另有2个与AI相关，仅国防和数字资产相对"
+          "link": "https://wallstreetcn.com/articles/3789035",
+          "content": "高盛预计，2027年美国经济将在增长温和、通胀回落中避免衰退，AI仍是投资主引擎，美联储政策有望从加息转向降息。 高盛经济学家David Mericle在12月27日发布的报告中预计， 美联储将在2027年1月再加息25个基点，至4.25%-4.5%，并于11月首次降息。 相比之下，债券市场目前定价还将加息约两次半。高盛认为美联储的实际立场将比市场预期温和，并预计2年期美债收益率在2027年下行，该收益率目前为4.86%。 通胀是这一判"
         },
         {
-          "text": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "text": "A股三大股指午后震荡盘整，光模块反弹，网络安全活跃，国债全线上扬，恒科指跌超3%，智谱跌近15%",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3788982",
-          "content": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 下周迎来2026年收官时刻，见闻财经日历提醒下周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月2日；摩尔线程MDC开发者大会下周二开幕，国产算力进展迎来检验。 三是年末行情。 下周全球美股、中国市场仅"
+          "link": "https://wallstreetcn.com/articles/3789012",
+          "content": "12月28日，A股午后维持震荡盘整的势头，沪指、深成指跌幅小幅扩大，创业板涨幅继续收窄。科创综指、科创50再低跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信等AI硬件回暖。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股午后进一步扩大跌幅，恒科指跌超3%，权重科网股集体大跌，光模块、芯片等科技股同样下挫，中芯国际、华虹宏力、海光芯正等跌幅居前。恒生生物科技指数跌超3%，生物医药股大跌"
         }
       ]
     },
@@ -89,40 +89,40 @@ window.BRIEFING_DATA = {
       "title": "其他",
       "items": [
         {
-          "text": "99 元，给新的一年留一点惊喜",
+          "text": "教育的新目标，绝不是换套题来做",
           "source": "少数派",
-          "link": "https://sspai.com/post/121563",
-          "content": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href=&#34;https://sspai.com/post/121563&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/121710",
+          "content": "去感受另一种教育，去成就另一种人。<a href=&#34;https://sspai.com/post/121710&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "本周看什么 | 最近值得一看的 10 部作品",
+          "text": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
           "source": "少数派",
-          "link": "https://sspai.com/post/121577",
-          "content": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=&#34;https://sspai.com/post/121577&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/121230",
+          "content": "突破通用控制限制，让三指手势也能传递。<a href=&#34;https://sspai.com/post/121230&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "城市漫步指南：如果在神户悠闲地「生活」一天",
+          "text": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
           "source": "少数派",
-          "link": "https://sspai.com/post/121353",
-          "content": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=&#34;https://sspai.com/post/121353&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/121734",
+          "content": "<p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途预付卡新规，首次将虚拟卡纳入监管</p><p>亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p>"
         },
         {
-          "text": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+          "text": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
           "source": "少数派",
-          "link": "https://sspai.com/post/119962",
-          "content": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=&#34;https://sspai.com/post/119962&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "link": "https://sspai.com/post/121442",
+          "content": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=&#34;https://sspai.com/post/121442&#34; target=&#34;_blank&#34;>查看全文</a>"
         },
         {
-          "text": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121513",
-          "content": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=&#34;https://sspai.com/post/121513&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "text": "Pulling up the ladder, locking down the future（1415 分 · 609 评论）",
+          "source": "Hacker News",
+          "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+          "content": ""
         },
         {
-          "text": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121231",
-          "content": "我想了半天，觉得无论如何，得能自己上厕所。<a href=&#34;https://sspai.com/post/121231&#34; target=&#34;_blank&#34;>查看全文</a>"
+          "text": "Anthropic engineer confirms putting a trojan in Claude Desktop（1193 分 · 336 评论）",
+          "source": "Hacker News",
+          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "content": ""
         }
       ]
     },
@@ -130,7 +130,7 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达（Python）",
+          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达（Python）",
           "source": "GitHub",
           "link": "https://github.com/Thysrael/Horizon",
           "content": ""
@@ -142,9 +142,15 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "nextlevelbuilder/ui-ux-pro-max-skill：nextlevelbuilder / ui-ux-pro-max-skill An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.（Python）",
+          "text": "Panniantong/Agent-Reach：Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "link": "https://github.com/Panniantong/Agent-Reach",
+          "content": ""
+        },
+        {
+          "text": "sergebulaev/linkedin-skills：sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.（Python）",
+          "source": "GitHub",
+          "link": "https://github.com/sergebulaev/linkedin-skills",
           "content": ""
         },
         {
@@ -154,15 +160,9 @@ window.BRIEFING_DATA = {
           "content": ""
         },
         {
-          "text": "kalil0321/reverse-api-engineer：kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.（Python）",
+          "text": "opendatalab/MinerU：opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/kalil0321/reverse-api-engineer",
-          "content": ""
-        },
-        {
-          "text": "anthropics/claude-code-action（TypeScript）",
-          "source": "GitHub",
-          "link": "https://github.com/anthropics/claude-code-action",
+          "link": "https://github.com/opendatalab/MinerU",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-20"];
+window.BRIEFING_ARCHIVE = ["2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21"];
