@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-28T08:43:06.685Z
+// 由 GitHub Actions 自动生成 2026-12-29T08:45:29.501Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "自然网站因网络攻击下线四天",
+          "text": "MIT 工程师将塑料垃圾变成食品原料",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86274",
-          "content": "全球第二大科研出版商施普林格·自然（Springer Nature）因重大网络攻击，已将其多个出版系统下线，科学期刊、研究论文的访问以及手稿提交服务中断。施普林格·自然 12 月 28 日发布声明称，目前还无法明确所有服务何时能够恢复，包括托管在数据中心和云端的服务仍将不可用。中断始于 12 月 24 日，此次故障影响了包括《自然》（Nature）、SpringerLink 和 BioMed Central 在内的主要出版平台，这些平台"
+          "link": "https://www.solidot.org/story?sid=86283",
+          "content": "MIT 研究团队通过基因工程改造细菌，将塑料废弃物分解产生的有机化合物转化为维生素和蛋白质等营养物质，并将其制成食品原料，用于制作蛋白棒。这项发表于最新一期《自然·化学工程》杂志的研究，为塑料废弃物资源化利用提供了新思路。中聚乙烯等塑料富含碳元素，却因分子结构稳定，难以直接被生物利用。团队开发了一种两阶段工艺，首先在强酸环境下将塑料分解为不同长度的二羧酸链，再利用微生物将其转化为营养物质。他们选用的是一种名为贝利阿西尼托杆菌的细菌。这种"
         },
         {
-          "text": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
+          "text": "Linux Man pages 再次因缺乏资金停止维护",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86273",
-          "content": "科学家发现通过阻断蛋白质 Ant2 能显著增强免疫系统 T 细胞的抗癌能力。T 细胞在免疫系统中发挥着核心作用，帮助识别并清除癌细胞在内的威胁。和其它活细胞一样，T 细胞依赖于代谢提供能量。研究人员发现，通过调控代谢过程能著增强 T 细胞的抗癌能力。通过抑制 Ant2 蛋白，研究人员干预了 T 细胞的能量代谢途径，迫使其采取另一种代谢策略。经过改造的免疫 T 细胞能维持更长时间的活性，增殖速度更快，且能更有效锁定并攻击癌细胞。这种转化不"
+          "link": "https://www.solidot.org/story?sid=86282",
+          "content": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。"
         },
         {
-          "text": "日本丙午年迷信如何在几十年后产生影响",
+          "text": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86272",
-          "content": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人"
+          "link": "https://www.solidot.org/story?sid=86281",
+          "content": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做"
         },
         {
-          "text": "Claude 客户端包含类木马的功能",
+          "text": "OpenSSH 10.7 释出",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86271",
-          "content": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。An"
+          "link": "https://www.solidot.org/story?sid=86280",
+          "content": "OpenSSH 10.7 释出。开发者表示在 AI 辅助 bug 发现时代将增加发布频率，让用户更快获得安全更新。开发者还表示欢迎报告 AI 发现的 bug——尤其是 bug 经过人工筛选、分析和测试用例验证，甚至还附带有修复建议。基于椭圆曲线加密标准 ECC P-256 最近报告存在弱点，OpenSSH 在生成新密钥时默认类型改为 NIST P-384，并新增了对后量子复合签名 ML-DSA-87 / ECDSA NIST 等的支持。"
         },
         {
-          "text": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+          "text": "科学家识别蜜蜂食物中缺少的营养",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86270",
-          "content": "SHA-512 属于 SHA-2 哈希算法家族，标准方法是是进行 80 轮迭代。清华大学的两位研究人员发表论文，评估了减少迭代轮次的情况下碰撞攻击的可行性。所谓碰撞攻击是指两个不同的信息产生了相同的哈希值。此前的碰撞攻击研究已达到 36 轮迭代，最新研究评估了 37、38 和 39 轮迭代的碰撞攻击。结果显示，37 和 38 轮迭代都能实现实际的碰撞攻击，而 39 轮还不可行，研究降低了其理论攻击复杂度。研究人员利用了消息差分结构、布尔"
+          "link": "https://www.solidot.org/story?sid=86279",
+          "content": "气候变化、栖息地丧失以及农业日益集约化，蜜蜂越来越难以找到其生存繁衍所需的多样化开花植物。花蜜主要提供糖分，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素及其它营养素。在这些营养素中，被称为甾醇（sterols）的脂类化合物蜜蜂无法自身合成，必须从食物中获取。当天然花粉匮乏时，养蜂人会提供人工食物，但这些人工食物缺乏蜜蜂所需的特定甾醇组合。研究团队通过基因工程改造了酵母菌 Yarrowia lipolytica，合成精确比例平衡的六种"
         },
         {
-          "text": "三省堂年度词是被 AI 超越的 Gyurareru",
+          "text": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86269",
-          "content": "日本辞典出版商三省堂编辑选择的 2026 年年度词是 ギュられる (Gyurareru)，由 shingyuraritī (奇点)和被动语态后缀 -rareru 组合而成，是一个网络俚语动词，意思是因 AI 的进步而被超越、取代或过时。以程序员为例：无论你学多少编程，想把它变成自己的核心竞争力，AI 终究还是会让你失去价值。日本另一家辞典出版商小学馆的年度新词是 〇〇疲れ — –zukare，意思是因……而产生的疲劳，比如因社交媒体而疲"
+          "link": "https://www.solidot.org/story?sid=86278",
+          "content": "微软官方博客最近承认 Windows 11 内置的照片应用的图库（Gallery）功能使用 AI 进行了重构，它一开始使用了 Claude Code，之后转向了 GitHub Copilot。对照片应用的逆向工程发现，微软开发者在重构过程中将部分代码命名为 VibePhotos。开发者还将两个源文件称为是 VibePhotosUtilities.cpp 和 VibePhotosSqlPool.cpp。微软用 WinUI 3 重构了照片编"
         }
       ]
     },
@@ -48,46 +48,70 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "台积电被曝敲定2027年涨价方案：先进制程涨幅约5%至10%，2纳米订单排到2028年以后",
+          "text": "创业板午后回落一度转跌，网络安全再掀暂停潮，国债集体反弹，恒指、恒科指齐涨，半导体活跃",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789041",
-          "content": "台积电先进制程涨价预期进一步升温。随着2027年临近，市场再度传出台积电已敲定新一轮涨价方案， 先进制程涨幅预计约为5%至10% ，但具体幅度将根据客户采用的制程节点及晶圆采购量有所不同。 据中国台湾省《经济日报》12月28日报道，业界传出台积电2027年调涨报价已定案，主要是为了反映生产成本上升。不过，业内人士认为，未来四年台积电的定价能力仍不是主要问题，真正值得关注的是产能扩张速度、美国出口管制政策以及市场需求变化。 台积电方面此前"
+          "link": "https://wallstreetcn.com/articles/3789092",
+          "content": "12月29日，A股全天冲高回落，创业板午后一度转跌，盘中曾涨超1.5%，科创50指数午后则一度接近平盘，盘中涨近2%。算力硬件午后涨幅收窄，光模块龙头股“易中天”等回吐涨幅，AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，光伏、煤炭、房地产等板块调整。银行、保险、白酒等板块走强。 港股全天维持涨势，恒指、恒科指午后回落，早盘恒科指一度涨超2%，权重科网股多数反弹，联想集团大涨超"
         },
         {
-          "text": "美军对古巴实施“精准打击”！哈瓦那港军事设施遭摧毁，特朗普称行动“完全成功”",
+          "text": "全球网络安全产业链全景图：AI重构攻防格局，谁将率先受益？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789040",
-          "content": "美国对古巴的施压已从制裁和燃料封锁升级为军事打击。特朗普政府再度动用军事力量，美古对峙风险急剧上升。 据 新华社 ， 美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。特朗普称，美军已摧毁哈瓦那港的军事设施和海军造船厂。 古巴一直在哈瓦那港建造、组装和测试各类攻击型无人机，“这些无人机可能直接威胁美国”。 据新华社报道， 特朗普称，美军对古巴的打击取得“完全成功” ，所有进攻性"
+          "link": "https://wallstreetcn.com/articles/3789117",
+          "content": "AI正在重塑全球网络安全产业格局。随着攻击手段智能化、防御体系自动化以及企业级AI应用加速落地，网络安全的防护对象和市场需求均在发生变化，行业迎来新一轮发展机遇。 华创证券认为，AI正在同时改写网络攻击与防御的效率边界，叠加合规要求从原则倡导转向强制落地，网络安全有望成为继AI Coding之后高价值企业级Agent商业化的重要突破方向。该机构维持计算机行业“推荐”评级， 建议关注网络安全、密码、量子、安全+银行IT及安全+数据五条主线"
         },
         {
-          "text": "50余家支付机构被AI黑客入侵，东方证券：安全从“成本项”变刚需、网安开支将持续抬升",
+          "text": "日元逼近年内低点，日本散户押注干预，多家机构为何认为还没到出手时机？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789039",
-          "content": "AI驱动的网络攻击近期突穿企业资金通道，暴露出传统防御体系的脆弱性。 在威胁激增的催化下，网络安全产业的经济价值正面临根本性重估，其角色正加速从被动的合规成本项，转变为保障核心业务连续性的刚需底座。 12月28日早盘， A股网络安全与量子科技概念股再度走强 ，天融信，麒麟信安，永信至诚等个股涨幅居前。市场的敏锐反应直接源于一则行业突发事件： 国内50余家第三方支付机构的银企直连业务端口及相关结算账户，遭到黑客借助AI工具发起的入侵 。 "
+          "link": "https://wallstreetcn.com/articles/3789114",
+          "content": "日元跌势重燃干预预期，但多位策略师认为，当前行情尚不足以促使日本当局出手。即便干预落地，在美元全面走强的背景下，效果也可能难以持久。 据彭博报道，日元兑美元周一一度下跌0.6%，至162.91，为7月触及年内低点163.99以来的最弱水平。美国对古巴发动空袭，推升了美元需求。周二东京早盘，日元收复部分失地，在162.62附近交投。 部分机构将干预门槛指向更弱的位置。Resona Holdings和三井住友银行的策略师认为，美元兑日元可能"
         },
         {
-          "text": "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷",
+          "text": "最卷的机构“卷”出了问题，一周内四家券商被“点名”",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789034",
-          "content": "亚马逊旗下AI健康助手在一项安全测试中被诱导绕过防护，披露了内部专有信息和潜在漏洞，让掌握大量敏感用户数据的企业在部署AI智能体时面临的网络风险进一步显现。 据英国《金融时报》12月28日报道，以色列特拉维夫网络安全初创公司Rein Security成功操纵了亚马逊的Health AI助手。该工具按指令描述了自身程序代码， 指出可能被黑客利用的缺陷，还给出了修复建议 ，其中一项漏洞据其称会暴露患者的身份识别号码等信息。 Rein并未利用"
+          "link": "https://wallstreetcn.com/articles/3789116",
+          "content": "12月21日至25日，不到一周内，监管密集出手。银行间市场交易商协会、深圳证监局、青岛证监局和中国人民银行甘肃省分行先后披露四份监管文件，涉及国泰海通、中山证券、联储证券、华龙证券四家券商及两名从业人员。 年末这一轮集中“点名”，释放出更明确的信号。券商机构的执业质量与从业人员的行为边界，正在被逐项核查、从严把关。 不该做的事情不能做，该有的风控流程一个也不能疏忽。 国泰海通：因内卷被查 2026年12月25日晚间，银行间市场交易商协会"
         },
         {
-          "text": "高盛2027年美国经济十大判断：AI通胀压力消退、美联储11月转向降息、衰退风险升至20%......",
+          "text": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789035",
-          "content": "高盛预计，2027年美国经济将在增长温和、通胀回落中避免衰退，AI仍是投资主引擎，美联储政策有望从加息转向降息。 高盛经济学家David Mericle在12月27日发布的报告中预计， 美联储将在2027年1月再加息25个基点，至4.25%-4.5%，并于11月首次降息。 相比之下，债券市场目前定价还将加息约两次半。高盛认为美联储的实际立场将比市场预期温和，并预计2年期美债收益率在2027年下行，该收益率目前为4.86%。 通胀是这一判"
+          "link": "https://wallstreetcn.com/articles/3789113",
+          "content": "英伟达正将其开放权重模型推向更大规模，同时把推理速度和部署效率置于研发重点。 据预训练研究员 George Grigorev 在接受 MTS 采访时透露， 公司正在研发旗舰级 Nemotron 模型，总参数量约 2 万亿，活跃参数量为 1000 亿，计划明年（2027 年）晚些时候发布。 尽管这款 2 万亿参数的 AI 模型采用了稀疏架构，但作为一款前沿级大语言模型（LLM），其对显存（VRAM）的需求依然会非常巨大。 此前，英伟达凭借"
         },
         {
-          "text": "A股三大股指午后震荡盘整，光模块反弹，网络安全活跃，国债全线上扬，恒科指跌超3%，智谱跌近15%",
+          "text": "中国创新药出海创纪录，拿走全球药物授权交易63%的首付款",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789012",
-          "content": "12月28日，A股午后维持震荡盘整的势头，沪指、深成指跌幅小幅扩大，创业板涨幅继续收窄。科创综指、科创50再低跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信等AI硬件回暖。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股午后进一步扩大跌幅，恒科指跌超3%，权重科网股集体大跌，光模块、芯片等科技股同样下挫，中芯国际、华虹宏力、海光芯正等跌幅居前。恒生生物科技指数跌超3%，生物医药股大跌"
+          "link": "https://wallstreetcn.com/articles/3789110",
+          "content": "“专利悬崖”压顶之下，欧美制药巨头正用创纪录的真金白银涌向中国补齐管线。2026年1月至12月中旬，全球药企与中国生物技术公司达成的授权许可（BD）交易总额升至1620亿美元，首次占据全球过半份额；更具标志性的是，中国药企今年拿走了全球药物授权交易63%的首付款，而2020年这一比例仅为3%。 这轮扫货潮由交易升级与研发优势共同驱动。以百时美施贵宝、辉瑞为代表的跨国药企正从单点引进转向百亿美元级的“多项目打包”，背后则是中国在临床试验端"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121807",
+          "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href=&#34;https://sspai.com/post/121807&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+          "source": "少数派",
+          "link": "https://sspai.com/post/120982",
+          "content": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href=&#34;https://sspai.com/post/120982&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121835",
+          "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href=&#34;https://sspai.com/post/121835&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派评 | 近期值得关注的 App",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121804",
+          "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=&#34;https://sspai.com/post/121804&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "教育的新目标，绝不是换套题来做",
           "source": "少数派",
@@ -99,30 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/121230",
           "content": "突破通用控制限制，让三指手势也能传递。<a href=&#34;https://sspai.com/post/121230&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121734",
-          "content": "<p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途预付卡新规，首次将虚拟卡纳入监管</p><p>亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p>"
-        },
-        {
-          "text": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121442",
-          "content": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href=&#34;https://sspai.com/post/121442&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "Pulling up the ladder, locking down the future（1415 分 · 609 评论）",
-          "source": "Hacker News",
-          "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-          "content": ""
-        },
-        {
-          "text": "Anthropic engineer confirms putting a trojan in Claude Desktop（1193 分 · 336 评论）",
-          "source": "Hacker News",
-          "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "content": ""
         }
       ]
     },
@@ -130,39 +130,39 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
-          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达（Python）",
-          "source": "GitHub",
-          "link": "https://github.com/Thysrael/Horizon",
-          "content": ""
-        },
-        {
           "text": "0x0funky/agent-sprite-forge：0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.（Python）",
           "source": "GitHub",
           "link": "https://github.com/0x0funky/agent-sprite-forge",
           "content": ""
         },
         {
-          "text": "Panniantong/Agent-Reach：Panniantong / Agent-Reach Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.（Python）",
+          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达（Python）",
           "source": "GitHub",
-          "link": "https://github.com/Panniantong/Agent-Reach",
+          "link": "https://github.com/Thysrael/Horizon",
           "content": ""
         },
         {
-          "text": "sergebulaev/linkedin-skills：sergebulaev / linkedin-skills Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.（Python）",
+          "text": "thisnick/agent-wechat：thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端（Rust）",
           "source": "GitHub",
-          "link": "https://github.com/sergebulaev/linkedin-skills",
+          "link": "https://github.com/thisnick/agent-wechat",
           "content": ""
         },
         {
-          "text": "google/or-tools：google / or-tools Google's Operations Research tools:（C++）",
+          "text": "BitterSecurity/Decepticon：BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team（Python）",
           "source": "GitHub",
-          "link": "https://github.com/google/or-tools",
+          "link": "https://github.com/BitterSecurity/Decepticon",
           "content": ""
         },
         {
-          "text": "opendatalab/MinerU：opendatalab / MinerU Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.（Python）",
+          "text": "NVIDIA/warp：NVIDIA / warp A Python framework for GPU-accelerated simulation, robotics, and machine learning.（Python）",
           "source": "GitHub",
-          "link": "https://github.com/opendatalab/MinerU",
+          "link": "https://github.com/NVIDIA/warp",
+          "content": ""
+        },
+        {
+          "text": "lusor-ai/lusor：lusor-ai / lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.（TypeScript）",
+          "source": "GitHub",
+          "link": "https://github.com/lusor-ai/lusor",
           "content": ""
         }
       ]
@@ -170,4 +170,4 @@ window.BRIEFING_DATA = {
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22","2026-12-21"];
+window.BRIEFING_ARCHIVE = ["2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23","2026-12-22"];
