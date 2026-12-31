@@ -1,46 +1,46 @@
-// 由 GitHub Actions 自动生成 2026-12-30T08:25:46.266Z
+// 由 GitHub Actions 自动生成 2026-12-31T08:28:32.459Z
 // 生成模式：原始标题
 window.BRIEFING_DATA = {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sections": [
     {
       "title": "AI发展",
       "items": [
         {
-          "text": "AI 音乐人在 Spotify 上大量流失听众",
+          "text": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86295",
-          "content": "对音乐流媒体平台 Spotify 上 18 位AI 音乐人的跟踪显示，他们的听众数量过去半年大幅下降了 66%。在六月份他们有 1430 万听众，12 月跌至了 490 万。与此同时，Spotify 的用户数仍然在增长：根据该公司三季度财报，月活用户数从 6 月底的 7.77 亿增至 9 月底的 7.88 亿。人类音乐人也在流失听众，但下滑幅度没有如此巨大，有 1 万以上听众的人类音乐人的平均降幅为 19%，只有 2 位人类音乐人的听众"
+          "link": "https://www.solidot.org/story?sid=86303",
+          "content": "SpaceX 的现任和前任员工透露，该公司工程师在日常工作和编写代码时严重依赖 Anthropic 的 Claude 及其它 AI 工具。其中两人表示，SpaceX 的工程师还曾秘密利用 Anthropic 的模型训练其 Grok 聊天机器人。使用一个 AI 模型的回答训练另一个模型的被称为“蒸馏”，这已成为科技行业普遍的做法。Anthropic 的服务条款禁止这种行为。当 Anthropic 的高层得知 SpaceX 工程师的行为程度"
         },
         {
-          "text": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+          "text": "新浏览器 Ladybird 释出首个 Windows 版本",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86294",
-          "content": "广泛使用的 GNU libc 库（glibc）被发现了一个有 26 年历史的、无需密码就能在本地获得 root 权限的漏洞。 问题的根源是 glibc 对环境变量 OUTPUT_CHARSET 的处理不当，组合其它缺陷，攻击者很容易就能获得 root 权限。使用 glibc 的发行版 Debian、Ubuntu、RHEL、Fedora、Amazon Linux、SUSE 和 Arch 基本都受到影响，安全补丁已在本月初释出。"
+          "link": "https://www.solidot.org/story?sid=86302",
+          "content": "在发布 macOS 和 Linux 的 Alpha 版本之后，新浏览器 Ladybird 释出首个 Windows 版本。Ladybird 的引擎完全从零开始编写，不使用 Blink、WebKit、Gecko 或其它浏览器引擎的任何代码，常用功能如图像/音频/视频格式、加密、图形等使用第三方库实现。Windows 版本采用与 macOS 和 Linux 版本相同的引擎，使用 Direct3D 页面渲染，GPU 视频解码，在沙盒环境运行网"
         },
         {
-          "text": "手机平板冰箱电视等 2027 年不再有补贴",
+          "text": "哈勃发现一颗正被母星磁虹吸的行星",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86293",
-          "content": "中国国家发展改革委、财政部星期二公布 2027 年大规模设备更新和消费品以旧换新政策。冰箱、电视、手机等品类明年不再纳入补贴范围。手机自 2025 年首次纳入国补范围，消费者购买符合条件的手机，可按最终销售价格的 15% 获得补贴，每件最高补贴 500 元，2026 年继续实施。手机厂商人士称，企业已按没有国补的情况制定营销方案。随着全国统一补贴退出，厂商需要更多依靠自身促销、渠道优惠和以旧换新活动维持市场需求。补贴退出之际，中国手机市"
+          "link": "https://www.solidot.org/story?sid=86301",
+          "content": "NASA 哈勃太空望远镜发现一颗太靠近母星，正被母星磁场虹吸的系外行星。这颗海王星大小的行星被称为 DS Tucanae A b，距离母星 DS Tuc A 大约 1300 万公里，公转一周仅八天。DS Tuc A 是一颗年轻的类太阳恒星，距离地球仅 140 光年。对行星的大气观测发现，其氢气正以每秒 100 到 400 公里被恒星吸取。研究人员估计，行星物质流失的速度可能超过每 10 亿年损失相当于四个地球质量的物质。这颗行星的质量不"
         },
         {
-          "text": "世界最大光学望远镜完成首次圆顶半圈转动",
+          "text": "SpaceX 计划建造月球通信网络",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86292",
-          "content": "欧洲南方天文台正在智利阿塔卡马沙漠建造世界最大的光学望远镜极大望远镜。虽然望远镜要到 2029 年才投入运行，但最近它实现了一个重要里程碑：工程师利用望远镜的电动系统将整个圆顶旋转了 180 度。望远镜圆顶高 262 英尺，直径 305 英尺，重量超过 1300 万磅，要移动如此庞然大物绝非易事。圆顶的运动与望远镜本体是相互独立的，这一设计旨在减少振动并提升观测清晰度。为让圆顶实现精准旋转，望远镜采用了一套类似于迷你铁路的系统，只不过是"
+          "link": "https://www.solidot.org/story?sid=86300",
+          "content": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 288 颗绕月球运行的卫星以及 317 颗位于地月空间之间的卫星。申请文件未披露 Lunarlink 的预计成本或融资方案。"
         },
         {
-          "text": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+          "text": "监控视频拍到熊本地震断层破裂瞬间",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86291",
-          "content": "Google 官方博客称，12 月 24-25 日该公司一个托管 Gemini 模型的独立云测试环境遭到入侵，攻击者利用涉及一个员工凭证的漏洞拷贝了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 模型代码的副本。Google 已经切断了攻击者的访问，目前没有迹象表明模型遭到篡改、有内部人员参与，或客户数据、用户数据及训练数据被未经授权访问，也没有发现任何证据表明攻击者接触过其它模型，包括尚未发布的下一代模型产品"
+          "link": "https://www.solidot.org/story?sid=86299",
+          "content": "7 月 28 日傍晚，日本南部发生 6.8 级地震。这场熊本地震由日奈久断层滑动引发，该断层横穿九州岛，菲律宾海板块正在此处向欧亚板块下方俯冲。地震产生的地震波撼动整座岛屿，数百栋建筑被毁，39 人遇难。超过 120 万人感受到强烈震动，部分震感远传至韩国。日本东京大学的研究人员拿到了当地居民的监控录像，这也是首次同时拍到地震造成的地表破裂以及伴随而来的震动，让人们能够以前所未有的视角，观察断层破裂附近地震是如何发生的。视频中可见，地表"
         },
         {
-          "text": "中国在 2026 年完成 99 次发射",
+          "text": "自然网站恢复上线",
           "source": "Solidot",
-          "link": "https://www.solidot.org/story?sid=86290",
-          "content": "中国国家航天局称，中国 2026 年航天发射次数达 99 次，写下历史新高。其中商业航天发射达到创纪录的 66 次，占全年航天发射次数的三分之二。中国 2025 年商业航天发射完成 50 次，占全年宇航发射总数的 54%。国家航天局局长单忠德说，中国 2026 年商业航天的发射能力稳步提升、科技创新持续增强、产业体量稳定增长，在重复使用运载火箭实现海上、陆地回收双突破。全年完成11次海上发射，形成了陆地为主、海上为辅，陆海协同的航天发射"
+          "link": "https://www.solidot.org/story?sid=86298",
+          "content": "期刊出版商施普林格·自然(Springer Nature)旗下平台 nature.com 和 Springer Nature Link 在下线超过五天之后恢复了上线。随着最后检查工作的完成，平台其他功能也将陆续恢复。此外，其科研论文的出版将于本周恢复；有关新提交的稿件，将在未来几天提供情况更新。其网络安全团队仍在外部专家的支持下继续调查此次事件。这次网络安全事件发生后，施普林格·自然采取了预防性措施，暂时关闭了相关系统和平台，以保护数据"
         }
       ]
     },
@@ -48,46 +48,64 @@ window.BRIEFING_DATA = {
       "title": "财经",
       "items": [
         {
-          "text": "高盛拆解未来五年芯片产业：摩尔定律逼近极限，台积电的护城河反而更深了",
+          "text": "美国关税引爆铜价，纽铜一度飙升18%，美股期货下跌，美伊战事重燃风险升温，美油大涨5%，黄金走强",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789216",
-          "content": "摩尔定律放缓并未终结算力需求，却让芯片制造变得更难、更贵。高盛认为，增量价值正向少数掌握先进制程与封装能力的企业集中，台积电处于这一链条的核心。 高盛12月4日发布半导体行业深度报告，由Allen Chang带领的16名分析师撰写，勾勒出至2030年的芯片技术路线。 报告认为，产业重心正从缩小单颗芯片，转向系统级技术协同优化（STCO），即通过先进封装、芯片堆叠、背面供电和光互连持续提升性能。 股价尚未反映这一乐观判断。台积电价在报告发"
+          "link": "https://wallstreetcn.com/articles/3789302",
+          "content": "地缘政治与贸易政策风险在2026年最后一个交易日同时升温，大宗商品剧烈波动，全球市场带着多重不确定性迈向2027年。 据纽约时报报道，美国总统特朗普正认真考虑重新对伊朗发动大规模军事打击，但尚未作出最终决定。消息推动布伦特原油日内涨幅达4.5%，报88.12美元/桶。WTI原油日内涨幅达5.0%，突破80美元/桶。 美国宣布将自1月1日起对进口精炼铜加征15%的关税。纽约铜价盘中一度飙升18%，伦敦金属交易所（LME）铜价最多上涨8.5"
         },
         {
-          "text": "AI前景疑虑加深，三星电子四季度股价跌34%，创2000年来最差季度",
+          "text": "A股2026收官！沪指重新站上3600点，全年跌超9%，网络安全再爆发，铜金属大涨，银行逆势下跌",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789215",
-          "content": "曾经最炙手可热的AI狂欢大赢家，在岁末成了抛售潮中最惨烈的重灾区。 周三（12月30日）韩国股市迎来2026年最后一个交易日，三星电子收跌2.8%，整个四季度累计暴跌34%， 创下2000年以来、即26年来的最差单季表现。 同业巨头SK海力士当日收跌2.9%，录得2008年以来最大季度跌幅。受两大存储芯片巨头拖累，韩国综合股价指数（Kospi）四季度大跌24%，同样创下26年最差单季纪录，在全球主要股指中垫底。 引发资金恐慌出逃的核心诱"
+          "link": "https://wallstreetcn.com/articles/3789286",
+          "content": "12月31日，A股A股早盘震荡走强，午后科创阵营进一步发力，主要指数悉数拉升，沪指重新站上3600点，深成指、创业板指涨超1%，科创总值涨超2%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 港股今年交易半天，下午休市。恒指、恒科指震荡上涨，权重科网股多数回"
         },
         {
-          "text": "阿维塔抛出“伪旗舰”红线",
+          "text": "澳大利亚最大零售商遭黑客攻击，圣诞节销售额损失6.5亿美元",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789217",
-          "content": "作者 | 周智宇 50万元级旗舰SUV的门槛，正在被重新划线。 大六座、“冰箱彩电大沙发”加高阶智驾，曾是国产9系最稳的通行公式。当50万元级挤满体量相近、标签雷同的大车，靠“大”和堆配置已经很难再解释高价。 2026年12月29日晚，阿维塔总裁雍军把刀先砍向了这批旧模板。他划出“2733”动力红线：主销版本缺2.0T发动机、70度以上电池、三电机四驱和纯电、增程、高速直驱三模驱动，就是一台“伪旗舰”。同台的董事长陈卓说得更直接，不少旗"
+          "link": "https://wallstreetcn.com/articles/3789308",
+          "content": "生鲜货架几近清空、线上渠道被迫停摆、约1400万名客户及会员信息遭泄露——在全年最关键的圣诞消费旺季，12月4日与8日接连发生的两起黑客攻击精准击中了澳大利亚最大连锁超市的命门。Woolworths Group周四发布交易所公告称，两起袭击导致公司在12月8日至30日的假日购物季损失约10亿澳元（合6.5亿美元）销售额，其股价自12月8日以来已累计下跌逾8%。 此次袭击不仅造成客户基础信息外泄（未涉及支付数据及密码），更直接瘫痪了Woo"
         },
         {
-          "text": "达利欧年末发声：人类造出了一个可能取代自己的“新物种”",
+          "text": "三重大山压顶，黄金创13年来最差年度表现，2027年还会更差吗？",
           "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789210",
-          "content": "桥水基金创始人达利欧（Ray Dalio）对AI的忧虑正在加深。 他认为，人类可能已经造出一个比自己更聪明、更强大的“新物种”，而能否驾驭这股力量，最终取决于人性。 达利欧周一在Substack发布年终长文。他写道： “在我看来，AI拥有自己的思想，因此人类实质上发明了一个很可能比人类更聪明、更强大的新物种。我想知道人类的命运将会如何。” 这番表态发布之际，AI智能体的自主性正受到更多质疑。就在上周，OpenAI关停了一组由实验模型运行"
+          "link": "https://wallstreetcn.com/articles/3789299",
+          "content": "开年冲上每盎司5595美元的历史峰值，年末却录得约17%的年度跌幅——2026年，黄金创下2013年以来最差年度表现，自1月高点回撤逾三分之一。美伊战争推升的能源通胀、全球央行的同步紧缩，以及人工智能（AI）交易退潮引发的流动性抛售形成“三重大山”，不仅终结了持续数年的贵金属牛市，更让黄金在动荡中罕见失灵。 市场剧烈反转的核心在于利率预期的彻底重估。 中东战事推高能源价格，迫使七国集团（G7）五大央行年内集体加息；在美联储主席凯文·沃什"
+        },
+        {
+          "text": "布油一度涨3.5%！特朗普被曝考虑再次大规模打击伊朗",
+          "source": "华尔街见闻",
+          "link": "https://wallstreetcn.com/articles/3789298",
+          "content": "美伊战事再现升级风险，油价在年末清淡交投中急升。 据媒体12月31日报道，美国和以色列官员透露， 美国总统特朗普正考虑对伊朗发动新一轮大规模军事打击。 特朗普政府官员已开会讨论相关选项，以色列军方处于高度戒备状态，但最终决定尚未作出，行动的时间和规模仍不明确。消息传出后， 布伦特原油在年末清淡交易中一度上涨3.5%，升破每桶87美元 。黄金亦同步上涨。 报道称，以色列方面已收到美方可能发动大规模袭击的通报。特朗普的顾问们对恢复大规模作战"
         },
         {
           "text": "年终礼遇，送礼首选丨迎接2027，为新的一年留一个见闻历的位置！",
           "source": "华尔街见闻",
           "link": "https://wallstreetcn.com/articles/3782813",
           "content": "本文来自华尔街见闻，欢迎下载APP查看更多"
-        },
-        {
-          "text": "甲骨文拟借近160亿美元购买OpenAI自研芯片，博通提供资金",
-          "source": "华尔街见闻",
-          "link": "https://wallstreetcn.com/articles/3789212",
-          "content": "OpenAI自研芯片迎来首笔融资安排：甲骨文将向博通借款采购，芯片供应链上的合作方正进一步充当出资方。 据两位知情人士透露， 甲骨文已安排借入近160亿美元，用于购买OpenAI定制的数据中心芯片Jalapeño。贷款方为博通，即该芯片的联合开发商。 监管文件显示，相关贷款额度最高157亿美元，可在数年内分批提取。甲骨文与博通分别披露了部分条款，但均未说明资金用于购买哪款芯片。 对投资者而言，这笔交易为OpenAI耗资庞大的芯片计划提供"
         }
       ]
     },
     {
       "title": "其他",
       "items": [
+        {
+          "text": "城市漫游指南：在神户、在山与海之间散步",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121822",
+          "content": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...<a href=&#34;https://sspai.com/post/121822&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121983",
+          "content": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。<a href=&#34;https://sspai.com/post/121983&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
+        {
+          "text": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+          "source": "少数派",
+          "link": "https://sspai.com/post/121517",
+          "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=&#34;https://sspai.com/post/121517&#34; target=&#34;_blank&#34;>查看全文</a>"
+        },
         {
           "text": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
           "source": "少数派",
@@ -105,24 +123,6 @@ window.BRIEFING_DATA = {
           "source": "少数派",
           "link": "https://sspai.com/post/121562",
           "content": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。<a href=&#34;https://sspai.com/post/121562&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121914",
-          "content": "腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。<a href=&#34;https://sspai.com/post/121914&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121846",
-          "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=&#34;https://sspai.com/post/121846&#34; target=&#34;_blank&#34;>查看全文</a>"
-        },
-        {
-          "text": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-          "source": "少数派",
-          "link": "https://sspai.com/post/121807",
-          "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href=&#34;https://sspai.com/post/121807&#34; target=&#34;_blank&#34;>查看全文</a>"
         }
       ]
     },
@@ -130,9 +130,33 @@ window.BRIEFING_DATA = {
       "title": "GitHub 热点项目",
       "items": [
         {
+          "text": "cursor/plugins：cursor / plugins Cursor plugin specification and official plugins（TypeScript）",
+          "source": "GitHub",
+          "link": "https://github.com/cursor/plugins",
+          "content": ""
+        },
+        {
           "text": "0x0funky/agent-sprite-forge：0x0funky / agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.（Python）",
           "source": "GitHub",
           "link": "https://github.com/0x0funky/agent-sprite-forge",
+          "content": ""
+        },
+        {
+          "text": "mattpocock/skills：mattpocock / skills Skills for Real Engineers. Straight from my .agents directory.（Shell）",
+          "source": "GitHub",
+          "link": "https://github.com/mattpocock/skills",
+          "content": ""
+        },
+        {
+          "text": "OpenBMB/VoxCPM：OpenBMB / VoxCPM VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（Python）",
+          "source": "GitHub",
+          "link": "https://github.com/OpenBMB/VoxCPM",
+          "content": ""
+        },
+        {
+          "text": "pbakaus/impeccable：pbakaus / impeccable The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.（Rust）",
+          "source": "GitHub",
+          "link": "https://github.com/pbakaus/impeccable",
           "content": ""
         },
         {
@@ -140,34 +164,10 @@ window.BRIEFING_DATA = {
           "source": "GitHub",
           "link": "https://github.com/BitterSecurity/Decepticon",
           "content": ""
-        },
-        {
-          "text": "Thysrael/Horizon：Thysrael / Horizon 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达（Python）",
-          "source": "GitHub",
-          "link": "https://github.com/Thysrael/Horizon",
-          "content": ""
-        },
-        {
-          "text": "thisnick/agent-wechat：thisnick / agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端（Rust）",
-          "source": "GitHub",
-          "link": "https://github.com/thisnick/agent-wechat",
-          "content": ""
-        },
-        {
-          "text": "shinyobjectz/raea：shinyobjectz / raea Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.（TypeScript）",
-          "source": "GitHub",
-          "link": "https://github.com/shinyobjectz/raea",
-          "content": ""
-        },
-        {
-          "text": "infiniflow/ragflow：infiniflow / ragflow RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.（Go）",
-          "source": "GitHub",
-          "link": "https://github.com/infiniflow/ragflow",
-          "content": ""
         }
       ]
     }
   ]
 };
 
-window.BRIEFING_ARCHIVE = ["2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24","2026-12-23"];
+window.BRIEFING_ARCHIVE = ["2026-12-31","2026-12-30","2026-12-29","2026-12-28","2026-12-27","2026-12-26","2026-12-25","2026-12-24"];
